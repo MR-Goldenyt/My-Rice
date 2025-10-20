@@ -1,0 +1,63 @@
+#!/bin/bash
+# Patched Omarchy VSCode theme setter
+
+# Paths
+VS_CODE_THEME="$HOME/.config/omarchy/current/theme/vscode.json"
+VS_CODE_SETTINGS="$HOME/.config/Code/User/settings.json"
+VS_CODE_SKIP_FLAG="$HOME/.local/state/omarchy/toggles/skip-vscode-theme-changes"
+
+# Check prerequisites
+if ! command -v code &>/dev/null; then
+  echo "VSCode CLI 'code' not found, skipping theme update."
+  exit 0
+fi
+
+if [[ -f "$VS_CODE_SKIP_FLAG" ]]; then
+  echo "Skipping VSCode theme changes (skip flag present)."
+  exit 0
+fi
+
+# Ensure settings.json exists
+mkdir -p "$(dirname "$VS_CODE_SETTINGS")"
+if [[ ! -f "$VS_CODE_SETTINGS" ]]; then
+  printf '{\n}\n' > "$VS_CODE_SETTINGS"
+fi
+
+# Read vscode.json for theme
+if [[ -f "$VS_CODE_THEME" ]]; then
+  theme_name=$(jq -r '.name // empty' "$VS_CODE_THEME")
+  extension=$(jq -r '.extension // empty' "$VS_CODE_THEME")
+
+  if [[ -z "$theme_name" ]]; then
+    echo "No theme name found in $VS_CODE_THEME, skipping."
+    exit 0
+  fi
+
+  # Install extension if not already installed
+  if [[ -n "$extension" ]] && ! code --list-extensions | grep -Fiq "$extension"; then
+    notify-send " Installing VSCode theme: $theme_name"
+    code --install-extension "$extension" >/dev/null
+  fi
+
+  # Safely update settings.json (JSONC-aware)
+  # Remove any existing workbench.colorTheme entry (handles trailing commas)
+  perl -i -0pe 's/,\s*"workbench\.colorTheme"\s*:\s*"[^"]*"//g' "$VS_CODE_SETTINGS"
+  perl -i -0pe 's/"workbench\.colorTheme"\s*:\s*"[^"]*",?\s*//g' "$VS_CODE_SETTINGS"
+
+  # Insert or update workbench.colorTheme
+  if ! grep -q '"workbench.colorTheme"' "$VS_CODE_SETTINGS"; then
+    # Insert after first {
+    perl -i -0pe "s/\{/\{\n  \"workbench.colorTheme\": \"$theme_name\",/" "$VS_CODE_SETTINGS"
+  else
+    # Replace existing
+    perl -i -0pe "s/\"workbench\.colorTheme\"\s*:\s*\"[^\"]*\"/\"workbench.colorTheme\": \"$theme_name\"/" "$VS_CODE_SETTINGS"
+  fi
+
+  echo "VSCode theme set to '$theme_name'. Reload VSCode to apply changes."
+else
+  # Remove theme if vscode.json doesn't exist
+  perl -i -0pe 's/,\s*"workbench\.colorTheme"\s*:\s*"[^"]*"//g' "$VS_CODE_SETTINGS"
+  perl -i -0pe 's/"workbench\.colorTheme"\s*:\s*"[^"]*",?\s*//g' "$VS_CODE_SETTINGS"
+  echo "No vscode.json found in current theme, removed workbench.colorTheme."
+fi
+

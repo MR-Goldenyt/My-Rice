@@ -1,0 +1,67 @@
+#!/bin/bash
+# === Omarchy Theme Setter ===
+
+if [[ -z $1 && $1 != "CNCLD" ]]; then
+  echo "Usage: omarchy-theme-set <theme-name>"
+  exit 1
+fi
+
+# Paths
+THEMES_DIR="$HOME/.config/omarchy/themes/"
+CURRENT_THEME_DIR="$HOME/.config/omarchy/current/theme"
+TMP_DIR="$HOME/.cache/wal/tmp"
+HOOKS="$HOME/.config/wal/hooks/hooks.sh"
+THEME_NAME=$(echo "$1" | sed -E 's/<[^>]+>//g' | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
+THEME_PATH="$THEMES_DIR/$THEME_NAME"
+
+# Ensure tmp exists
+mkdir -p "$TMP_DIR"
+
+# Cleanup tmp if too many images
+TMP_COUNT=$(find "$TMP_DIR" -type f | wc -l)
+if (( TMP_COUNT > 50 )); then
+    rm -f "$TMP_DIR"/*
+fi
+
+# Check theme exists
+[[ ! -d "$THEME_PATH" ]] && echo "Theme '$THEME_NAME' does not exist in $THEMES_DIR" && exit 1
+
+# Update theme symlink
+ln -nsf "$THEME_PATH" "$CURRENT_THEME_DIR"
+
+# Change background
+omarchy-theme-bg-next
+
+# Stop waybar temporarily
+pkill -x waybar
+
+# Get current wallpaper
+CURRENT_BACKGROUND_LINK="$HOME/.config/omarchy/current/background"
+REAL_BG=$(readlink -f "$CURRENT_BACKGROUND_LINK")
+
+# Resize wallpaper if not already resized
+RESIZED="$TMP_DIR/$(basename "$REAL_BG")"
+[[ ! -f "$RESIZED" ]] && magick "$REAL_BG" -resize 1920x1080\> "$RESIZED"
+
+# Generate Pywal colors
+wal -i "$RESIZED" -n -s -e
+
+# Reload components
+omarchy-restart-swayosd
+hyprctl reload
+pkill -SIGUSR2 btop
+makoctl reload
+
+# Apply theme to apps
+omarchy-theme-set-terminal
+omarchy-theme-set-gnome
+omarchy-theme-set-eza
+omarchy-theme-set-browser
+omarchy-theme-set-vscode
+
+# Run additional hooks
+$HOOKS
+
+# Restart waybar
+setsid uwsm app -- waybar >/dev/null 2>&1 &
+

@@ -1,0 +1,1 @@
+/home/ymuhamma/.config/.rion-ricing/.script/fastfetch_auto.sh

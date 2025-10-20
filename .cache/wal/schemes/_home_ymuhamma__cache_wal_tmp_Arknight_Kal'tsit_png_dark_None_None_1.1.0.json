@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Kal'tsit.png",
+    "alpha": "100",
+    "special": {
+        "background": "#1a1715",
+        "foreground": "#ebeae2",
+        "cursor": "#ebeae2"
+    },
+    "colors": {
+        "color0": "#1a1715",
+        "color1": "#909e59",
+        "color2": "#7A8582",
+        "color3": "#A7A59D",
+        "color4": "#C0B9AB",
+        "color5": "#D2D4AA",
+        "color6": "#CFD1CE",
+        "color7": "#ebeae2",
+        "color8": "#a4a39e",
+        "color9": "#767A8D",
+        "color10": "#7A8582",
+        "color11": "#A7A59D",
+        "color12": "#C0B9AB",
+        "color13": "#D2D4AA",
+        "color14": "#CFD1CE",
+        "color15": "#ebeae2"
+    }
+}

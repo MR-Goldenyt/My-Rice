@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/home/ymuhamma/.cache/wal/tmp/Genshin_Hutao.png"
+let background = "#0f0c14"
+let foreground = "#b4c4d8"
+let cursor     = "#b4c4d8"
+
+" Colors
+let color0  = "#0f0c14"
+let color1  = "#494D70"
+let color2  = "#3E5881"
+let color3  = "#536A92"
+let color4  = "#596C94"
+let color5  = "#6C819E"
+let color6  = "#7089AF"
+let color7  = "#b4c4d8"
+let color8  = "#7d8997"
+let color9  = "#494D70"
+let color10 = "#3E5881"
+let color11 = "#536A92"
+let color12 = "#596C94"
+let color13 = "#6C819E"
+let color14 = "#7089AF"
+let color15 = "#b4c4d8"

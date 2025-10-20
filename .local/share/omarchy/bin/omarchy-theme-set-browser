@@ -1,0 +1,31 @@
+#!/bin/bash
+
+CHROMIUM_THEME=~/.config/omarchy/current/theme/chromium.theme
+
+if omarchy-cmd-present chromium || omarchy-cmd-present brave; then
+  if [[ -f $CHROMIUM_THEME ]]; then
+    raw=$(<"$CHROMIUM_THEME")
+
+    # Check if it is already a hex value
+    if [[ $raw =~ ^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$ ]]; then
+      THEME_HEX_COLOR="$raw"
+    else
+      # Assume it's comma-separated RGB
+      IFS=',' read -r r g b <<< "$raw"
+      THEME_HEX_COLOR=$(printf '#%02x%02x%02x' "$r" "$g" "$b")
+    fi
+  else
+    # Use a default, neutral grey if theme doesn't have a color
+    THEME_HEX_COLOR="#1c2027"
+  fi
+
+  if omarchy-cmd-present chromium; then
+    echo "{\"BrowserThemeColor\": \"$THEME_HEX_COLOR\"}" | tee "/etc/chromium/policies/managed/color.json" >/dev/null
+    chromium --refresh-platform-policy --no-startup-window
+  fi
+
+  if omarchy-cmd-present brave; then
+    echo "{\"BrowserThemeColor\": \"$THEME_HEX_COLOR\"}" | tee "/etc/brave/policies/managed/color.json" >/dev/null
+    brave --refresh-platform-policy --no-startup-window
+  fi
+fi

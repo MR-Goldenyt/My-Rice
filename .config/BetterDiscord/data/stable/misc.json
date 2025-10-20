@@ -1,0 +1,13 @@
+{
+    "version": "1.12.7",
+    "drawerStates": {
+        "settings": {
+            "addons": false,
+            "store": false,
+            "customcss": true,
+            "window": false,
+            "editor": false,
+            "developer": false
+        }
+    }
+}

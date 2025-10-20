@@ -1,0 +1,21 @@
+set $wallpaper /home/ymuhamma/.cache/wal/tmp/Genshin_Hutao.png
+
+set $background #0f0c14
+set $foreground #b4c4d8
+
+set $color0 #0f0c14
+set $color1 #494D70
+set $color2 #3E5881
+set $color3 #536A92
+set $color4 #596C94
+set $color5 #6C819E
+set $color6 #7089AF
+set $color7 #b4c4d8
+set $color8 #7d8997
+set $color9 #494D70
+set $color10 #3E5881
+set $color11 #536A92
+set $color12 #596C94
+set $color13 #6C819E
+set $color14 #7089AF
+set $color15 #b4c4d8

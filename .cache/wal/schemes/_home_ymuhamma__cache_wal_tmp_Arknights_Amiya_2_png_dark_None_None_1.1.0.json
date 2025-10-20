@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknights_Amiya_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0a0d0f",
+        "foreground": "#c4dbe7",
+        "cursor": "#c4dbe7"
+    },
+    "colors": {
+        "color0": "#0a0d0f",
+        "color1": "#958372",
+        "color2": "#3C6488",
+        "color3": "#487299",
+        "color4": "#5B8AB3",
+        "color5": "#65A2D6",
+        "color6": "#77C6F7",
+        "color7": "#c4dbe7",
+        "color8": "#8999a1",
+        "color9": "#958372",
+        "color10": "#3C6488",
+        "color11": "#487299",
+        "color12": "#5B8AB3",
+        "color13": "#65A2D6",
+        "color14": "#77C6F7",
+        "color15": "#c4dbe7"
+    }
+}

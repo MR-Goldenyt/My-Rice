@@ -1,0 +1,18 @@
+{
+	"all": {
+		"cachedState": {
+			"date": "2025-10-18T15:08:51.155Z",
+			"value": false
+		},
+		"general": {
+			"showButton": true,
+			"showItem": false,
+			"playEnable": true,
+			"playDisable": true
+		},
+		"selections": {
+			"enableSound": "stream_started",
+			"disableSound": "stream_ended"
+		}
+	}
+}

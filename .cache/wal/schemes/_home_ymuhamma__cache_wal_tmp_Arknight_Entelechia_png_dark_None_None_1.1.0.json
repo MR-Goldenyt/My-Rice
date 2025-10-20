@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Entelechia.png",
+    "alpha": "100",
+    "special": {
+        "background": "#101212",
+        "foreground": "#d1b1bc",
+        "cursor": "#d1b1bc"
+    },
+    "colors": {
+        "color0": "#101212",
+        "color1": "#9C1C2E",
+        "color2": "#A43844",
+        "color3": "#8E5154",
+        "color4": "#9E6167",
+        "color5": "#CB636C",
+        "color6": "#666485",
+        "color7": "#d1b1bc",
+        "color8": "#927b83",
+        "color9": "#9C1C2E",
+        "color10": "#A43844",
+        "color11": "#8E5154",
+        "color12": "#9E6167",
+        "color13": "#CB636C",
+        "color14": "#666485",
+        "color15": "#d1b1bc"
+    }
+}

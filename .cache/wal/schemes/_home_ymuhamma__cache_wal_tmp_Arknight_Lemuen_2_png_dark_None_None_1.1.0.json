@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Lemuen_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#1b191c",
+        "foreground": "#ebe3e3",
+        "cursor": "#ebe3e3"
+    },
+    "colors": {
+        "color0": "#1b191c",
+        "color1": "#c27a7e",
+        "color2": "#B2AEB0",
+        "color3": "#E0A8A8",
+        "color4": "#DCC8B7",
+        "color5": "#B9BFCC",
+        "color6": "#D0CED0",
+        "color7": "#ebe3e3",
+        "color8": "#a49e9e",
+        "color9": "#AD9483",
+        "color10": "#B2AEB0",
+        "color11": "#E0A8A8",
+        "color12": "#DCC8B7",
+        "color13": "#B9BFCC",
+        "color14": "#D0CED0",
+        "color15": "#ebe3e3"
+    }
+}

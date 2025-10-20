@@ -1,0 +1,26 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\SimonTatham\PuTTY\Sessions\wal]
+"Colour0"="180,196,216"  ; Default Foreground
+"Colour1"="180,196,216"  ; Default Bold Foreground
+"Colour2"="15,12,20"  ; Default Background
+"Colour3"="15,12,20"  ; Default Bold Background
+"Colour4"="15,12,20"  ; Cursor Text
+"Colour5"="180,196,216"  ; Cursor Color
+"Colour6"="15,12,20"  ; ANSI Black
+"Colour7"="125,137,151"  ; ANSI Black Bold
+"Colour8"="73,77,112"  ; ANSI Red
+"Colour9"="73,77,112"  ; ANSI Red Bold
+"Colour10"="62,88,129"  ; ANSI Green
+"Colour11"="62,88,129"  ; ANSI Green Bold
+"Colour12"="83,106,146"  ; ANSI Yellow
+"Colour13"="83,106,146"  ; ANSI Yellow Bold
+"Colour14"="89,108,148"  ; ANSI Blue
+"Colour15"="89,108,148"  ; ANSI Blue Bold
+"Colour16"="108,129,158"  ; ANSI Magenta
+"Colour17"="108,129,158"  ; ANSI Magenta Bold
+"Colour18"="112,137,175"  ; ANSI Cyan
+"Colour19"="112,137,175"  ; ANSI Cyan Bold
+"Colour20"="180,196,216"  ; ANSI White
+"Colour21"="180,196,216"  ; ANSI White Bold
+

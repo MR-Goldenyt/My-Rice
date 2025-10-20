@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Furina.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0E1226",
+        "foreground": "#e4e6ec",
+        "cursor": "#e4e6ec"
+    },
+    "colors": {
+        "color0": "#0E1226",
+        "color1": "#6A99D3",
+        "color2": "#929AB1",
+        "color3": "#D2ACAF",
+        "color4": "#9DAECF",
+        "color5": "#B0CBE7",
+        "color6": "#CDD5EA",
+        "color7": "#e4e6ec",
+        "color8": "#9fa1a5",
+        "color9": "#6A99D3",
+        "color10": "#929AB1",
+        "color11": "#D2ACAF",
+        "color12": "#9DAECF",
+        "color13": "#B0CBE7",
+        "color14": "#CDD5EA",
+        "color15": "#e4e6ec"
+    }
+}
