@@ -1,28 +1,28 @@
 {
-    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Hutao.png",
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/mamohsen.png",
     "alpha": "100",
 
     "special": {
-        "background": "#0f0c14",
-        "foreground": "#b4c4d8",
-        "cursor": "#b4c4d8"
+        "background": "#041417",
+        "foreground": "#cebeb2",
+        "cursor": "#cebeb2"
     },
     "colors": {
-        "color0": "#0f0c14",
-        "color1": "#494D70",
-        "color2": "#3E5881",
-        "color3": "#536A92",
-        "color4": "#596C94",
-        "color5": "#6C819E",
-        "color6": "#7089AF",
-        "color7": "#b4c4d8",
-        "color8": "#7d8997",
-        "color9": "#494D70",
-        "color10": "#3E5881",
-        "color11": "#536A92",
-        "color12": "#596C94",
-        "color13": "#6C819E",
-        "color14": "#7089AF",
-        "color15": "#b4c4d8"
+        "color0": "#041417",
+        "color1": "#37484E",
+        "color2": "#494D4D",
+        "color3": "#705347",
+        "color4": "#71675F",
+        "color5": "#A0644E",
+        "color6": "#DA7857",
+        "color7": "#cebeb2",
+        "color8": "#90857c",
+        "color9": "#37484E",
+        "color10": "#494D4D",
+        "color11": "#705347",
+        "color12": "#71675F",
+        "color13": "#A0644E",
+        "color14": "#DA7857",
+        "color15": "#cebeb2"
     }
 }

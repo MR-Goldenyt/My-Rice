@@ -47,10 +47,12 @@ else
   fi
 
   # Set new background symlink
-  ln -nsf "$NEW_BACKGROUND" "$CURRENT_BACKGROUND_LINK"
-  
-  swww img "$NEW_BACKGROUND" --transition-fps 60 --transition-type any
-
+  if [[ -f "$NEW_BACKGROUND" ]]; then
+    ln -nsf "$NEW_BACKGROUND" "$CURRENT_BACKGROUND_LINK"
+    swww img "$CURRENT_BACKGROUND_LINK" --transition-fps 60 --transition-type any
+  else
+    echo "Warning: background file not found: $NEW_BACKGROUND"
+  fi
   # # Relaunch swaybg
   # pkill -x swaybg
   # setsid uwsm app -- swaybg -i "$CURRENT_BACKGROUND_LINK" -m fill >/dev/null 2>&1 &

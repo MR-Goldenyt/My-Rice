@@ -12,7 +12,7 @@ CURRENT_THEME_DIR="$HOME/.config/omarchy/current/theme"
 TMP_DIR="$HOME/.cache/wal/tmp"
 HOOKS="$HOME/.config/wal/hooks/hooks.sh"
 THEME_NAME=$(echo "$1" | sed -E 's/<[^>]+>//g' | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
-THEME_PATH="$THEMES_DIR/$THEME_NAME"
+THEME_PATH="$THEMES_DIR$THEME_NAME"
 
 # Ensure tmp exists
 mkdir -p "$TMP_DIR"
@@ -25,6 +25,11 @@ fi
 
 # Check theme exists
 [[ ! -d "$THEME_PATH" ]] && echo "Theme '$THEME_NAME' does not exist in $THEMES_DIR" && exit 1
+
+if [[ "$THEME_NAME" == "riced" ]]; then
+    wallpaper-picker.sh "--no-menu"
+    exit 0
+fi
 
 # Update theme symlink
 ln -nsf "$THEME_PATH" "$CURRENT_THEME_DIR"
@@ -44,7 +49,9 @@ RESIZED="$TMP_DIR/$(basename "$REAL_BG")"
 [[ ! -f "$RESIZED" ]] && magick "$REAL_BG" -resize 1920x1080\> "$RESIZED"
 
 # Generate Pywal colors
-wal -i "$RESIZED" -n -s -e
+if ! wal -i "$RESIZED" -n -s -e 2>"$TMP_DIR/wal.err"; then
+    echo "[WARNING] Pywal failed to generate a palette on first try. Skipping."
+fi
 
 # Reload components
 omarchy-restart-swayosd
@@ -57,11 +64,12 @@ omarchy-theme-set-terminal
 omarchy-theme-set-gnome
 omarchy-theme-set-eza
 omarchy-theme-set-browser
-omarchy-theme-set-vscode
+nohup omarchy-theme-set-vscode >/dev/null 2>&1 </dev/null &
 
 # Run additional hooks
 $HOOKS
 
 # Restart waybar
-setsid uwsm app -- waybar >/dev/null 2>&1 &
+nohup setsid uwsm app -- waybar >/dev/null 2>&1 </dev/null &
+
 

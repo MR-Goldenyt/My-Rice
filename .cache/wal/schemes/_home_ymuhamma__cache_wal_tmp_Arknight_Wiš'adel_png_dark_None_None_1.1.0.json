@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Wi\u0161'adel.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0f0c0f",
+        "foreground": "#efe2e0",
+        "cursor": "#efe2e0"
+    },
+    "colors": {
+        "color0": "#0f0c0f",
+        "color1": "#A06A68",
+        "color2": "#B9827D",
+        "color3": "#A77E80",
+        "color4": "#B68B87",
+        "color5": "#D7A7A1",
+        "color6": "#EAC3BC",
+        "color7": "#efe2e0",
+        "color8": "#a79e9c",
+        "color9": "#A06A68",
+        "color10": "#B9827D",
+        "color11": "#A77E80",
+        "color12": "#B68B87",
+        "color13": "#D7A7A1",
+        "color14": "#EAC3BC",
+        "color15": "#efe2e0"
+    }
+}

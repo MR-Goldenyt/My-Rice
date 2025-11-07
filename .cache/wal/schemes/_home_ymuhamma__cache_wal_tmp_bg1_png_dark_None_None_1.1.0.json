@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/bg1.png",
+    "alpha": "100",
+    "special": {
+        "background": "#111821",
+        "foreground": "#c8c4be",
+        "cursor": "#c8c4be"
+    },
+    "colors": {
+        "color0": "#111821",
+        "color1": "#976668",
+        "color2": "#C66F70",
+        "color3": "#998D77",
+        "color4": "#CC997A",
+        "color5": "#63738E",
+        "color6": "#817E8F",
+        "color7": "#c8c4be",
+        "color8": "#8c8985",
+        "color9": "#976668",
+        "color10": "#C66F70",
+        "color11": "#998D77",
+        "color12": "#CC997A",
+        "color13": "#63738E",
+        "color14": "#817E8F",
+        "color15": "#c8c4be"
+    }
+}

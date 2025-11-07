@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Wuthering_Shorekeeper_6.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0c0e1c",
+        "foreground": "#d8cfe6",
+        "cursor": "#d8cfe6"
+    },
+    "colors": {
+        "color0": "#0c0e1c",
+        "color1": "#3A5DBF",
+        "color2": "#565DA6",
+        "color3": "#5D70CE",
+        "color4": "#9273AF",
+        "color5": "#6395DB",
+        "color6": "#9F9BE3",
+        "color7": "#d8cfe6",
+        "color8": "#9790a1",
+        "color9": "#3A5DBF",
+        "color10": "#565DA6",
+        "color11": "#5D70CE",
+        "color12": "#9273AF",
+        "color13": "#6395DB",
+        "color14": "#9F9BE3",
+        "color15": "#d8cfe6"
+    }
+}

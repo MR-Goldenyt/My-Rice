@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-nord.png",
+    "alpha": "100",
+    "special": {
+        "background": "#1a1d24",
+        "foreground": "#cdd9e2",
+        "cursor": "#cdd9e2"
+    },
+    "colors": {
+        "color0": "#1a1d24",
+        "color1": "#5E81AC",
+        "color2": "#7191AA",
+        "color3": "#6C8EB3",
+        "color4": "#7CA3C2",
+        "color5": "#85A5C4",
+        "color6": "#A3B9D1",
+        "color7": "#cdd9e2",
+        "color8": "#8f979e",
+        "color9": "#5E81AC",
+        "color10": "#7191AA",
+        "color11": "#6C8EB3",
+        "color12": "#7CA3C2",
+        "color13": "#85A5C4",
+        "color14": "#A3B9D1",
+        "color15": "#cdd9e2"
+    }
+}

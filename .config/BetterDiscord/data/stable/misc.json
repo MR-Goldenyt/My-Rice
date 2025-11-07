@@ -3,9 +3,9 @@
     "drawerStates": {
         "settings": {
             "addons": false,
-            "store": false,
+            "store": true,
             "customcss": true,
-            "window": false,
+            "window": true,
             "editor": false,
             "developer": false
         }

@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Yae Miko_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#463021",
+        "foreground": "#f5eae2",
+        "cursor": "#f5eae2"
+    },
+    "colors": {
+        "color0": "#463021",
+        "color1": "#EFA997",
+        "color2": "#F1B8A9",
+        "color3": "#E1C6B1",
+        "color4": "#F5C7B6",
+        "color5": "#D3DCCE",
+        "color6": "#F6D6C9",
+        "color7": "#f5eae2",
+        "color8": "#aba39e",
+        "color9": "#EFA997",
+        "color10": "#F1B8A9",
+        "color11": "#E1C6B1",
+        "color12": "#F5C7B6",
+        "color13": "#D3DCCE",
+        "color14": "#F6D6C9",
+        "color15": "#f5eae2"
+    }
+}

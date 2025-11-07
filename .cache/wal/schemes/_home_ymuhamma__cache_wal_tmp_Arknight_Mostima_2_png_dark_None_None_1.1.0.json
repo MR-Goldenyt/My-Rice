@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Mostima_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#120f0e",
+        "foreground": "#e5e3e4",
+        "cursor": "#e5e3e4"
+    },
+    "colors": {
+        "color0": "#120f0e",
+        "color1": "#DF9B69",
+        "color2": "#67718C",
+        "color3": "#79879D",
+        "color4": "#A49EA3",
+        "color5": "#D5B39C",
+        "color6": "#D5C7B6",
+        "color7": "#e5e3e4",
+        "color8": "#a09e9f",
+        "color9": "#DF9B69",
+        "color10": "#67718C",
+        "color11": "#79879D",
+        "color12": "#A49EA3",
+        "color13": "#D5B39C",
+        "color14": "#D5C7B6",
+        "color15": "#e5e3e4"
+    }
+}

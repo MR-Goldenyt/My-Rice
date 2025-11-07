@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/0-ship-at-sea.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#0E0D0B",
+        "foreground": "#dbc5a6",
+        "cursor": "#dbc5a6"
+    },
+    "colors": {
+        "color0": "#0E0D0B",
+        "color1": "#6B5945",
+        "color2": "#A05419",
+        "color3": "#8F5628",
+        "color4": "#DB6B15",
+        "color5": "#EB8623",
+        "color6": "#F58F2A",
+        "color7": "#dbc5a6",
+        "color8": "#998974",
+        "color9": "#6B5945",
+        "color10": "#A05419",
+        "color11": "#8F5628",
+        "color12": "#DB6B15",
+        "color13": "#EB8623",
+        "color14": "#F58F2A",
+        "color15": "#dbc5a6"
+    }
+}

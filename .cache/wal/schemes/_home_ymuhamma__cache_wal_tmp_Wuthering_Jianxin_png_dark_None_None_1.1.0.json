@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Wuthering_Jianxin.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0e0e0f",
+        "foreground": "#e4e5ea",
+        "cursor": "#e4e5ea"
+    },
+    "colors": {
+        "color0": "#0e0e0f",
+        "color1": "#697A84",
+        "color2": "#8C7D83",
+        "color3": "#59A0A6",
+        "color4": "#A09FA5",
+        "color5": "#BABEC6",
+        "color6": "#CFCDD4",
+        "color7": "#e4e5ea",
+        "color8": "#9fa0a3",
+        "color9": "#697A84",
+        "color10": "#8C7D83",
+        "color11": "#59A0A6",
+        "color12": "#A09FA5",
+        "color13": "#BABEC6",
+        "color14": "#CFCDD4",
+        "color15": "#e4e5ea"
+    }
+}

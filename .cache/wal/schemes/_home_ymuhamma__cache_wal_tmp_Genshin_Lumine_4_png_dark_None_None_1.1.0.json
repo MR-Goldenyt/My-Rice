@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Lumine_4.png",
+    "alpha": "100",
+    "special": {
+        "background": "#222223",
+        "foreground": "#cfd2d9",
+        "cursor": "#cfd2d9"
+    },
+    "colors": {
+        "color0": "#222223",
+        "color1": "#727985",
+        "color2": "#5860B6",
+        "color3": "#7A848E",
+        "color4": "#7291AC",
+        "color5": "#6EA5D3",
+        "color6": "#949A9F",
+        "color7": "#cfd2d9",
+        "color8": "#909397",
+        "color9": "#727985",
+        "color10": "#5860B6",
+        "color11": "#7A848E",
+        "color12": "#7291AC",
+        "color13": "#6EA5D3",
+        "color14": "#949A9F",
+        "color15": "#cfd2d9"
+    }
+}

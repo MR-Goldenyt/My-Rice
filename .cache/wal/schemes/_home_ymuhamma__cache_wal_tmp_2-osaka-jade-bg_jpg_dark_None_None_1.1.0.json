@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/2-osaka-jade-bg.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#030F0D",
+        "foreground": "#80d6ab",
+        "cursor": "#80d6ab"
+    },
+    "colors": {
+        "color0": "#030F0D",
+        "color1": "#0A663B",
+        "color2": "#555D2B",
+        "color3": "#107347",
+        "color4": "#256D4B",
+        "color5": "#0D8C53",
+        "color6": "#12A764",
+        "color7": "#80d6ab",
+        "color8": "#599577",
+        "color9": "#0A663B",
+        "color10": "#555D2B",
+        "color11": "#107347",
+        "color12": "#256D4B",
+        "color13": "#0D8C53",
+        "color14": "#12A764",
+        "color15": "#80d6ab"
+    }
+}

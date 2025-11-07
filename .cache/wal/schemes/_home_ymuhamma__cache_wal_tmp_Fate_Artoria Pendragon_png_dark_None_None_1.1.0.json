@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Fate_Artoria Pendragon.png",
+    "alpha": "100",
+    "special": {
+        "background": "#131819",
+        "foreground": "#dee1e1",
+        "cursor": "#dee1e1"
+    },
+    "colors": {
+        "color0": "#131819",
+        "color1": "#758A8B",
+        "color2": "#4BB5B4",
+        "color3": "#8D9393",
+        "color4": "#9DA2A0",
+        "color5": "#AEB3B1",
+        "color6": "#BEC1BD",
+        "color7": "#dee1e1",
+        "color8": "#9b9d9d",
+        "color9": "#758A8B",
+        "color10": "#4BB5B4",
+        "color11": "#8D9393",
+        "color12": "#9DA2A0",
+        "color13": "#AEB3B1",
+        "color14": "#BEC1BD",
+        "color15": "#dee1e1"
+    }
+}

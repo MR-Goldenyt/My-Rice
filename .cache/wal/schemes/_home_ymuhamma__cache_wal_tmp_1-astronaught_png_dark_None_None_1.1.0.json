@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-astronaught.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0E1217",
+        "foreground": "#c4b3ba",
+        "cursor": "#c4b3ba"
+    },
+    "colors": {
+        "color0": "#0E1217",
+        "color1": "#583B44",
+        "color2": "#4F4A51",
+        "color3": "#6A585D",
+        "color4": "#986262",
+        "color5": "#CA706B",
+        "color6": "#D59175",
+        "color7": "#c4b3ba",
+        "color8": "#897d82",
+        "color9": "#583B44",
+        "color10": "#4F4A51",
+        "color11": "#6A585D",
+        "color12": "#986262",
+        "color13": "#CA706B",
+        "color14": "#D59175",
+        "color15": "#c4b3ba"
+    }
+}

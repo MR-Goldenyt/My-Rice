@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Ayaka.png",
+    "alpha": "100",
+    "special": {
+        "background": "#17191e",
+        "foreground": "#c5c4ca",
+        "cursor": "#c5c4ca"
+    },
+    "colors": {
+        "color0": "#17191e",
+        "color1": "#527AA4",
+        "color2": "#977E83",
+        "color3": "#778596",
+        "color4": "#5B85AF",
+        "color5": "#6A8EB2",
+        "color6": "#6C9BC3",
+        "color7": "#c5c4ca",
+        "color8": "#89898d",
+        "color9": "#527AA4",
+        "color10": "#977E83",
+        "color11": "#778596",
+        "color12": "#5B85AF",
+        "color13": "#6A8EB2",
+        "color14": "#6C9BC3",
+        "color15": "#c5c4ca"
+    }
+}

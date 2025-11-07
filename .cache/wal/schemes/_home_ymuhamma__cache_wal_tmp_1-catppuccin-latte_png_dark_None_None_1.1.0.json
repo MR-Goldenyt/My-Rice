@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-catppuccin-latte.png",
+    "alpha": "100",
+    "special": {
+        "background": "#838585",
+        "foreground": "#e0e9ea",
+        "cursor": "#e0e9ea"
+    },
+    "colors": {
+        "color0": "#838585",
+        "color1": "#FEEFDD",
+        "color2": "#FEEEDC",
+        "color3": "#FDF0DD",
+        "color4": "#FCF1DE",
+        "color5": "#D3D3EB",
+        "color6": "#E9CEE7",
+        "color7": "#e0e9ea",
+        "color8": "#9ca3a3",
+        "color9": "#FEEFDD",
+        "color10": "#FEEEDC",
+        "color11": "#FDF0DD",
+        "color12": "#FCF1DE",
+        "color13": "#D3D3EB",
+        "color14": "#E9CEE7",
+        "color15": "#e0e9ea"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/StarRail_Acheron.png",
+    "alpha": "100",
+    "special": {
+        "background": "#100f0f",
+        "foreground": "#e2dfdc",
+        "cursor": "#e2dfdc"
+    },
+    "colors": {
+        "color0": "#100f0f",
+        "color1": "#E1B257",
+        "color2": "#697C93",
+        "color3": "#A39C97",
+        "color4": "#C7B5AB",
+        "color5": "#D2C7B8",
+        "color6": "#ADBFCF",
+        "color7": "#e2dfdc",
+        "color8": "#9e9c9a",
+        "color9": "#E1B257",
+        "color10": "#697C93",
+        "color11": "#A39C97",
+        "color12": "#C7B5AB",
+        "color13": "#D2C7B8",
+        "color14": "#ADBFCF",
+        "color15": "#e2dfdc"
+    }
+}

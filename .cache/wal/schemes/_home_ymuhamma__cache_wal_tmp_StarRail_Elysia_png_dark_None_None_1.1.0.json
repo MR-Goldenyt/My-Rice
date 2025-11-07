@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/StarRail_Elysia.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0d1b16",
+        "foreground": "#eee1ca",
+        "cursor": "#eee1ca"
+    },
+    "colors": {
+        "color0": "#0d1b16",
+        "color1": "#DDA25F",
+        "color2": "#CEA860",
+        "color3": "#1F6688",
+        "color4": "#55748D",
+        "color5": "#778390",
+        "color6": "#BCA490",
+        "color7": "#eee1ca",
+        "color8": "#a69d8d",
+        "color9": "#DDA25F",
+        "color10": "#CEA860",
+        "color11": "#1F6688",
+        "color12": "#55748D",
+        "color13": "#778390",
+        "color14": "#BCA490",
+        "color15": "#eee1ca"
+    }
+}

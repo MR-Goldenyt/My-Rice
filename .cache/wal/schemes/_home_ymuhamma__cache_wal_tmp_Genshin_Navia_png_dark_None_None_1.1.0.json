@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Genshin_Navia.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0E152F",
+        "foreground": "#96b8e3",
+        "cursor": "#96b8e3"
+    },
+    "colors": {
+        "color0": "#0E152F",
+        "color1": "#3469B2",
+        "color2": "#4E6BA7",
+        "color3": "#1E64C6",
+        "color4": "#3171CB",
+        "color5": "#457CC8",
+        "color6": "#AC7781",
+        "color7": "#96b8e3",
+        "color8": "#69809e",
+        "color9": "#3469B2",
+        "color10": "#4E6BA7",
+        "color11": "#1E64C6",
+        "color12": "#3171CB",
+        "color13": "#457CC8",
+        "color14": "#AC7781",
+        "color15": "#96b8e3"
+    }
+}

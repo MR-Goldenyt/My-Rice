@@ -331,7 +331,7 @@
                 }
             },
             "likes": 14,
-            "downloads": 7728,
+            "downloads": 7758,
             "tags": [
                 "chat",
                 "utility"
@@ -359,7 +359,7 @@
                 "guild": null
             },
             "likes": 534,
-            "downloads": 1145828,
+            "downloads": 1147231,
             "tags": [
                 "voice",
                 "enhancement",
@@ -378,7 +378,7 @@
             "file_name": "MessageUtilities.plugin.js",
             "type": "plugin",
             "description": "Adds several Quick Actions for Messages (Delete, Edit, Pin, etc.)",
-            "version": "1.9.9",
+            "version": "2.0.0",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -394,7 +394,7 @@
                 }
             },
             "likes": 71,
-            "downloads": 68421,
+            "downloads": 68574,
             "tags": [
                 "text",
                 "chat",
@@ -403,9 +403,9 @@
                 "shortcut"
             ],
             "thumbnail_url": "/resources/thumbnails/272.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/MessageUtilities/MessageUtilities.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/69536fd26d5a04b32aa97c6f0d4e3bdc134eb3ed/Plugins/MessageUtilities/MessageUtilities.plugin.js",
             "initial_release_date": "2021-03-06T17:42:27.275547Z",
-            "latest_release_date": "2025-06-28T16:54:47.746915Z",
+            "latest_release_date": "2025-10-22T20:54:06.529669Z",
             "guild": null
         },
         "nospotifypause.plugin.js": {
@@ -430,7 +430,7 @@
                 }
             },
             "likes": 3,
-            "downloads": 13420,
+            "downloads": 13702,
             "tags": [
                 "enhancement",
                 "utility"
@@ -458,7 +458,7 @@
                 "guild": null
             },
             "likes": 21,
-            "downloads": 34124,
+            "downloads": 34294,
             "tags": [
                 "transparent",
                 "layout",
@@ -494,7 +494,7 @@
                 }
             },
             "likes": 18,
-            "downloads": 12643,
+            "downloads": 12678,
             "tags": [
                 "chat",
                 "shortcut",
@@ -523,7 +523,7 @@
                 "guild": null
             },
             "likes": 20,
-            "downloads": 27781,
+            "downloads": 28087,
             "tags": [
                 "enhancement",
                 "utility"
@@ -551,7 +551,7 @@
                 "guild": null
             },
             "likes": 103,
-            "downloads": 118425,
+            "downloads": 118569,
             "tags": [
                 "roles",
                 "chat",
@@ -587,7 +587,7 @@
                 }
             },
             "likes": 115,
-            "downloads": 150797,
+            "downloads": 151446,
             "tags": [
                 "enhancement",
                 "utility"
@@ -615,7 +615,7 @@
                 "guild": null
             },
             "likes": 217,
-            "downloads": 365985,
+            "downloads": 366420,
             "tags": [
                 "enhancement"
             ],
@@ -642,7 +642,7 @@
                 "guild": null
             },
             "likes": 38,
-            "downloads": 40169,
+            "downloads": 40325,
             "tags": [
                 "customizable",
                 "dark",
@@ -672,7 +672,7 @@
                 "guild": null
             },
             "likes": 6,
-            "downloads": 9218,
+            "downloads": 9270,
             "tags": [
                 "customizable"
             ],
@@ -704,7 +704,7 @@
                 }
             },
             "likes": 79,
-            "downloads": 85219,
+            "downloads": 85395,
             "tags": [
                 "utility",
                 "voice",
@@ -738,7 +738,7 @@
                 }
             },
             "likes": 90,
-            "downloads": 87252,
+            "downloads": 87343,
             "tags": [
                 "channels",
                 "shortcut",
@@ -774,7 +774,7 @@
                 "guild": null
             },
             "likes": 86,
-            "downloads": 115928,
+            "downloads": 116209,
             "tags": [
                 "transparent",
                 "red",
@@ -805,7 +805,7 @@
                 "guild": null
             },
             "likes": 5,
-            "downloads": 22131,
+            "downloads": 22768,
             "tags": [
                 "emotes",
                 "chat"
@@ -833,7 +833,7 @@
                 "guild": null
             },
             "likes": 21,
-            "downloads": 35791,
+            "downloads": 35950,
             "tags": [
                 "transparent",
                 "customizable",
@@ -868,7 +868,7 @@
                 }
             },
             "likes": 76,
-            "downloads": 83278,
+            "downloads": 83461,
             "tags": [
                 "transparent",
                 "customizable",
@@ -904,7 +904,7 @@
                 }
             },
             "likes": 8,
-            "downloads": 5391,
+            "downloads": 5442,
             "tags": [
                 "utility"
             ],
@@ -936,7 +936,7 @@
                 }
             },
             "likes": 447,
-            "downloads": 739023,
+            "downloads": 739987,
             "tags": [
                 "transparent",
                 "dark",
@@ -975,7 +975,7 @@
                 }
             },
             "likes": 120,
-            "downloads": 118181,
+            "downloads": 118379,
             "tags": [
                 "anime",
                 "transparent"
@@ -1003,7 +1003,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 4209,
+            "downloads": 4239,
             "tags": [
                 "game",
                 "activity",
@@ -1032,7 +1032,7 @@
                 "guild": null
             },
             "likes": 30,
-            "downloads": 39828,
+            "downloads": 39987,
             "tags": [
                 "utility",
                 "enhancement",
@@ -1061,7 +1061,7 @@
                 "guild": null
             },
             "likes": 13,
-            "downloads": 14213,
+            "downloads": 14233,
             "tags": [
                 "utility",
                 "edit"
@@ -1089,7 +1089,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 2110,
+            "downloads": 2138,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -1123,7 +1123,7 @@
                 }
             },
             "likes": 67,
-            "downloads": 88805,
+            "downloads": 89032,
             "tags": [
                 "dark",
                 "light"
@@ -1156,7 +1156,7 @@
                 }
             },
             "likes": 668,
-            "downloads": 922707,
+            "downloads": 923442,
             "tags": [
                 "customizable",
                 "nature"
@@ -1189,7 +1189,7 @@
                 }
             },
             "likes": 64,
-            "downloads": 104580,
+            "downloads": 104683,
             "tags": [
                 "dark",
                 "light",
@@ -1217,8 +1217,8 @@
                 "discord_snowflake": "574870314928832533",
                 "guild": null
             },
-            "likes": 135,
-            "downloads": 140635,
+            "likes": 136,
+            "downloads": 140784,
             "tags": [
                 "dark"
             ],
@@ -1245,7 +1245,7 @@
                 "guild": null
             },
             "likes": 2,
-            "downloads": 15534,
+            "downloads": 15772,
             "tags": [
                 "notifications",
                 "enhancement",
@@ -1263,7 +1263,7 @@
             "file_name": "GameActivityToggle.plugin.js",
             "type": "plugin",
             "description": "Adds a Quick-Toggle Game Activity Button",
-            "version": "1.3.7",
+            "version": "1.3.8",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -1279,7 +1279,7 @@
                 }
             },
             "likes": 795,
-            "downloads": 1428454,
+            "downloads": 1429639,
             "tags": [
                 "utility",
                 "activity",
@@ -1287,9 +1287,9 @@
                 "shortcut"
             ],
             "thumbnail_url": "/resources/thumbnails/306.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/dacd2becd56f01cf5421de02d8b96b9539e62b5b/Plugins/GameActivityToggle/GameActivityToggle.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/1c39e6452e6594c48f3e2647e963a66e0bf640a9/Plugins/GameActivityToggle/GameActivityToggle.plugin.js",
             "initial_release_date": "2021-03-20T13:44:43.833082Z",
-            "latest_release_date": "2025-10-17T20:19:18.952041Z",
+            "latest_release_date": "2025-10-22T20:50:38.611111Z",
             "guild": null
         },
         "autoscroll.plugin.js": {
@@ -1308,8 +1308,8 @@
                 "discord_snowflake": "300294176501923841",
                 "guild": null
             },
-            "likes": 15,
-            "downloads": 8593,
+            "likes": 16,
+            "downloads": 8621,
             "tags": [
                 "enhancement",
                 "utility"
@@ -1337,7 +1337,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 1742,
+            "downloads": 1755,
             "tags": [
                 "channels",
                 "enhancement",
@@ -1368,7 +1368,7 @@
                 "guild": null
             },
             "likes": 53,
-            "downloads": 71134,
+            "downloads": 71319,
             "tags": [
                 "dark"
             ],
@@ -1395,7 +1395,7 @@
                 "guild": null
             },
             "likes": 12,
-            "downloads": 29751,
+            "downloads": 29864,
             "tags": [
                 "dark",
                 "customizable",
@@ -1430,7 +1430,7 @@
                 }
             },
             "likes": 1,
-            "downloads": 1929,
+            "downloads": 1966,
             "tags": [
                 "enhancement",
                 "utility"
@@ -1447,7 +1447,7 @@
             "file_name": "FavoriteMedia.plugin.js",
             "type": "plugin",
             "description": "Allows to favorite GIFs, images, videos and audios.",
-            "version": "1.13.12",
+            "version": "1.13.13",
             "author": {
                 "github_id": "58090137",
                 "github_name": "Dastan21",
@@ -1458,16 +1458,16 @@
                 "guild": null
             },
             "likes": 207,
-            "downloads": 138983,
+            "downloads": 139214,
             "tags": [
                 "enhancement",
                 "utility",
                 "chat"
             ],
             "thumbnail_url": "/resources/thumbnails/1224.png",
-            "latest_source_url": "https://raw.githubusercontent.com/Dastan21/BDAddons/4d3458e5b25332236159018a7471c2ca4c68031f/plugins/FavoriteMedia/FavoriteMedia.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/Dastan21/BDAddons/e8449372923cfeb8e85ad680aad155be8ac57568/plugins/FavoriteMedia/FavoriteMedia.plugin.js",
             "initial_release_date": "2021-06-21T10:16:01.971859Z",
-            "latest_release_date": "2025-10-07T15:49:19.53002Z",
+            "latest_release_date": "2025-10-18T09:48:51.2771Z",
             "guild": null
         },
         "system24.theme.css": {
@@ -1486,8 +1486,8 @@
                 "discord_snowflake": "508863359777505290",
                 "guild": null
             },
-            "likes": 59,
-            "downloads": 45961,
+            "likes": 60,
+            "downloads": 46422,
             "tags": [
                 "customizable",
                 "dark"
@@ -1520,7 +1520,7 @@
                 }
             },
             "likes": 18,
-            "downloads": 21234,
+            "downloads": 21293,
             "tags": [
                 "roles",
                 "enhancement"
@@ -1553,7 +1553,7 @@
                 "guild": null
             },
             "likes": 133,
-            "downloads": 112193,
+            "downloads": 112351,
             "tags": [
                 "enhancement",
                 "utility",
@@ -1571,7 +1571,7 @@
             "file_name": "PersonalPins.plugin.js",
             "type": "plugin",
             "description": "Allows you to locally pin Messages",
-            "version": "2.3.0",
+            "version": "2.3.1",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -1587,16 +1587,16 @@
                 }
             },
             "likes": 105,
-            "downloads": 51307,
+            "downloads": 51372,
             "tags": [
                 "chat",
                 "enhancement",
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/278.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/ea8c9a8752c3f79e0ce0eeceae63a594654edbfc/Plugins/PersonalPins/PersonalPins.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/43c12de50133cbc485661ebb02e58a085e88b118/Plugins/PersonalPins/PersonalPins.plugin.js",
             "initial_release_date": "2021-03-06T17:48:42.644664Z",
-            "latest_release_date": "2025-07-30T05:20:56.580706Z",
+            "latest_release_date": "2025-10-22T20:21:58.901529Z",
             "guild": null
         },
         "pesterchum.theme.css": {
@@ -1621,7 +1621,7 @@
                 }
             },
             "likes": 19,
-            "downloads": 12369,
+            "downloads": 12456,
             "tags": [
                 "flat",
                 "customizable",
@@ -1651,8 +1651,8 @@
                 "discord_snowflake": "1124341362955919371",
                 "guild": null
             },
-            "likes": 3,
-            "downloads": 4765,
+            "likes": 4,
+            "downloads": 4854,
             "tags": [
                 "customizable",
                 "dark"
@@ -1680,7 +1680,7 @@
                 "guild": null
             },
             "likes": 281,
-            "downloads": 612166,
+            "downloads": 612858,
             "tags": [
                 "utility",
                 "security",
@@ -1710,7 +1710,7 @@
                 "guild": null
             },
             "likes": 173,
-            "downloads": 171036,
+            "downloads": 171212,
             "tags": [
                 "servers",
                 "enhancement"
@@ -1743,7 +1743,7 @@
                 }
             },
             "likes": 22,
-            "downloads": 25636,
+            "downloads": 25663,
             "tags": [
                 "members",
                 "enhancement"
@@ -1771,7 +1771,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 1086,
+            "downloads": 1119,
             "tags": [
                 "game",
                 "fun",
@@ -1805,7 +1805,7 @@
                 }
             },
             "likes": 6,
-            "downloads": 16068,
+            "downloads": 16269,
             "tags": [
                 "channels",
                 "enhancement",
@@ -1824,7 +1824,7 @@
             "file_name": "FriendNotifications.plugin.js",
             "type": "plugin",
             "description": "Shows a Notification when a Friend or a User, you choose to observe, changes their Status",
-            "version": "2.1.3",
+            "version": "2.1.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -1840,14 +1840,14 @@
                 }
             },
             "likes": 273,
-            "downloads": 422336,
+            "downloads": 422874,
             "tags": [
                 "friends"
             ],
             "thumbnail_url": "/resources/thumbnails/270.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/7f6f0db801e89e898f2c4ae62a40aae5adb2b397/Plugins/FriendNotifications/FriendNotifications.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6bd558d7e346ca0a0a3e49e117ba7ea0de253710/Plugins/FriendNotifications/FriendNotifications.plugin.js",
             "initial_release_date": "2021-03-06T17:39:08.505912Z",
-            "latest_release_date": "2025-07-30T05:26:52.572811Z",
+            "latest_release_date": "2025-10-22T20:12:06.020018Z",
             "guild": null
         },
         "headerpresence.plugin.js": {
@@ -1867,7 +1867,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 1935,
+            "downloads": 1958,
             "tags": [
                 "activity",
                 "status",
@@ -1902,8 +1902,8 @@
                     "avatar_hash": "a_421544d89dcae9c3abfd599acbcebee6                "
                 }
             },
-            "likes": 245,
-            "downloads": 127020,
+            "likes": 247,
+            "downloads": 127491,
             "tags": [
                 "layout",
                 "nature",
@@ -1934,7 +1934,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 4651,
+            "downloads": 4689,
             "tags": [
                 "text",
                 "enhancement",
@@ -1968,7 +1968,7 @@
                 }
             },
             "likes": 44,
-            "downloads": 88245,
+            "downloads": 88367,
             "tags": [
                 "chat",
                 "text",
@@ -1997,7 +1997,7 @@
                 "guild": null
             },
             "likes": 56,
-            "downloads": 55834,
+            "downloads": 55899,
             "tags": [
                 "chat",
                 "utility"
@@ -2014,7 +2014,7 @@
             "file_name": "LiveTyping.plugin.js",
             "type": "plugin",
             "description": "Typing status per user on servers, channels or threads.",
-            "version": "1.1.3",
+            "version": "1.1.5",
             "author": {
                 "github_id": "90235641",
                 "github_name": "zrodevkaan",
@@ -2030,16 +2030,16 @@
                 }
             },
             "likes": 4,
-            "downloads": 2980,
+            "downloads": 3064,
             "tags": [
                 "friends",
                 "members",
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/1641.png",
-            "latest_source_url": "https://raw.githubusercontent.com/zrodevkaan/BDPlugins/12f6ac92caafb58456b7c4d150db029cd52b0aed/Plugins/LiveTyping/LiveTyping.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/zrodevkaan/BDPlugins/3d5f0d6e8189645d68698bef82b427da3500a054/Plugins/LiveTyping/LiveTyping.plugin.js",
             "initial_release_date": "2025-04-27T23:15:15.971051Z",
-            "latest_release_date": "2025-06-29T05:30:58.469502Z",
+            "latest_release_date": "2025-10-22T11:58:59.495408Z",
             "guild": null
         },
         "betterrolecolors.plugin.js": {
@@ -2059,7 +2059,7 @@
                 "guild": null
             },
             "likes": 498,
-            "downloads": 1018849,
+            "downloads": 1019720,
             "tags": [
                 "fun",
                 "chat",
@@ -2095,7 +2095,7 @@
                 }
             },
             "likes": 7,
-            "downloads": 6161,
+            "downloads": 6185,
             "tags": [
                 "text",
                 "enhancement",
@@ -2130,7 +2130,7 @@
                 }
             },
             "likes": 48,
-            "downloads": 61259,
+            "downloads": 61321,
             "tags": [
                 "edit",
                 "servers"
@@ -2158,7 +2158,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 4822,
+            "downloads": 4887,
             "tags": [
                 "fun",
                 "text",
@@ -2192,8 +2192,8 @@
                     "avatar_hash": "9c81716265f90ddb92c06af468a0094d                  "
                 }
             },
-            "likes": 38,
-            "downloads": 33154,
+            "likes": 39,
+            "downloads": 33237,
             "tags": [
                 "transparent",
                 "anime",
@@ -2222,7 +2222,7 @@
                 "guild": null
             },
             "likes": 204,
-            "downloads": 393980,
+            "downloads": 394419,
             "tags": [
                 "customizable",
                 "transparent",
@@ -2256,7 +2256,7 @@
                 "guild": null
             },
             "likes": 279,
-            "downloads": 449894,
+            "downloads": 450346,
             "tags": [
                 "dark",
                 "black",
@@ -2279,7 +2279,7 @@
             "file_name": "open-in-mpv.plugin.js",
             "type": "plugin",
             "description": "Use the context menu to open a video in mpv.",
-            "version": "2.2.1",
+            "version": "2.3.0",
             "author": {
                 "github_id": "50302352",
                 "github_name": "binarynoise",
@@ -2290,15 +2290,15 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 605,
+            "downloads": 611,
             "tags": [
                 "shortcut",
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/1419.png",
-            "latest_source_url": "https://raw.githubusercontent.com/binarynoise/open-in-mpv/6293201a6d19ac06918ed8ffeb153c441c912512/open-in-mpv.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/binarynoise/open-in-mpv/07873bdc31beac6ec58720363778a102b785aca9/open-in-mpv.plugin.js",
             "initial_release_date": "2024-02-20T17:54:04.774311Z",
-            "latest_release_date": "2025-08-31T13:11:03.868187Z",
+            "latest_release_date": "2025-10-22T18:48:48.076183Z",
             "guild": null
         },
         "minimalimprovementborderless.theme.css": {
@@ -2318,7 +2318,7 @@
                 "guild": null
             },
             "likes": 6,
-            "downloads": 8458,
+            "downloads": 8473,
             "tags": [
                 "flat",
                 "dark",
@@ -2352,7 +2352,7 @@
                 }
             },
             "likes": 6,
-            "downloads": 3548,
+            "downloads": 3621,
             "tags": [
                 "servers",
                 "members",
@@ -2388,7 +2388,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 1592,
+            "downloads": 1648,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -2422,7 +2422,7 @@
                 }
             },
             "likes": 24,
-            "downloads": 21862,
+            "downloads": 21949,
             "tags": [
                 "customizable",
                 "game",
@@ -2453,7 +2453,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 3902,
+            "downloads": 3925,
             "tags": [
                 "text",
                 "enhancement",
@@ -2483,7 +2483,7 @@
                 "guild": null
             },
             "likes": 135,
-            "downloads": 232160,
+            "downloads": 232473,
             "tags": [
                 "black",
                 "dark",
@@ -2517,7 +2517,7 @@
                 }
             },
             "likes": 11,
-            "downloads": 15061,
+            "downloads": 15083,
             "tags": [
                 "layout",
                 "other"
@@ -2550,7 +2550,7 @@
                 "guild": null
             },
             "likes": 239,
-            "downloads": 233009,
+            "downloads": 233224,
             "tags": [
                 "fun",
                 "shortcut",
@@ -2585,7 +2585,7 @@
                 }
             },
             "likes": 1,
-            "downloads": 11167,
+            "downloads": 11268,
             "tags": [
                 "flat",
                 "customizable",
@@ -2616,7 +2616,7 @@
                 "guild": null
             },
             "likes": 27,
-            "downloads": 29885,
+            "downloads": 29957,
             "tags": [
                 "flat",
                 "customizable",
@@ -2646,7 +2646,7 @@
                 "guild": null
             },
             "likes": 181,
-            "downloads": 364851,
+            "downloads": 365499,
             "tags": [
                 "status",
                 "activity",
@@ -2681,7 +2681,7 @@
                 }
             },
             "likes": 126,
-            "downloads": 145547,
+            "downloads": 145705,
             "tags": [
                 "customizable",
                 "dark",
@@ -2710,7 +2710,7 @@
                 "guild": null
             },
             "likes": 15,
-            "downloads": 12669,
+            "downloads": 12697,
             "tags": [
                 "voice",
                 "channels",
@@ -2739,7 +2739,7 @@
                 "guild": null
             },
             "likes": 11,
-            "downloads": 40380,
+            "downloads": 40442,
             "tags": [
                 "light",
                 "flat"
@@ -2772,7 +2772,7 @@
                 }
             },
             "likes": 32,
-            "downloads": 10823,
+            "downloads": 10836,
             "tags": [
                 "members",
                 "organization"
@@ -2805,7 +2805,7 @@
                 }
             },
             "likes": 1477,
-            "downloads": 2142424,
+            "downloads": 2144129,
             "tags": [
                 "voice",
                 "utility"
@@ -2843,7 +2843,7 @@
                 }
             },
             "likes": 16,
-            "downloads": 20414,
+            "downloads": 20523,
             "tags": [
                 "fun",
                 "activity",
@@ -2872,7 +2872,7 @@
                 "guild": null
             },
             "likes": 2,
-            "downloads": 1503,
+            "downloads": 1525,
             "tags": [
                 "game",
                 "activity",
@@ -2903,7 +2903,7 @@
                 "guild": null
             },
             "likes": 6,
-            "downloads": 3883,
+            "downloads": 3888,
             "tags": [
                 "enhancement",
                 "chat",
@@ -2932,7 +2932,7 @@
                 "guild": null
             },
             "likes": 375,
-            "downloads": 254218,
+            "downloads": 254465,
             "tags": [
                 "dark",
                 "purple",
@@ -2963,7 +2963,7 @@
                 "guild": null
             },
             "likes": 19,
-            "downloads": 10813,
+            "downloads": 10828,
             "tags": [
                 "shortcut",
                 "organization",
@@ -2997,7 +2997,7 @@
                 }
             },
             "likes": 405,
-            "downloads": 200241,
+            "downloads": 200546,
             "tags": [
                 "anime",
                 "customizable"
@@ -3025,7 +3025,7 @@
                 "guild": null
             },
             "likes": 45,
-            "downloads": 70456,
+            "downloads": 70615,
             "tags": [
                 "fun",
                 "enhancement"
@@ -3042,7 +3042,7 @@
             "file_name": "ServerFolders.plugin.js",
             "type": "plugin",
             "description": "Changes Discord's Folders, Servers open in a new Container, also adds extra Features to more easily organize, customize and manage your Folders",
-            "version": "7.4.2",
+            "version": "7.4.3",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -3058,16 +3058,16 @@
                 }
             },
             "likes": 115,
-            "downloads": 98723,
+            "downloads": 98867,
             "tags": [
                 "servers",
                 "organization",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/288.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/a806c07abd7558cda623e79ed9c318db1153d28e/Plugins/ServerFolders/ServerFolders.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/9318805c9eda6d4f44203e63ad1ff684fca8c4fa/Plugins/ServerFolders/ServerFolders.plugin.js",
             "initial_release_date": "2021-03-06T17:58:53.484472Z",
-            "latest_release_date": "2025-06-28T16:57:46.993209Z",
+            "latest_release_date": "2025-10-22T20:58:23.028597Z",
             "guild": null
         },
         "unicodeemojis.plugin.js": {
@@ -3087,7 +3087,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 3262,
+            "downloads": 3277,
             "tags": [
                 "edit",
                 "chat"
@@ -3120,7 +3120,7 @@
                 }
             },
             "likes": 19,
-            "downloads": 13247,
+            "downloads": 13371,
             "tags": [
                 "channels",
                 "enhancement"
@@ -3148,7 +3148,7 @@
                 "guild": null
             },
             "likes": 8,
-            "downloads": 5179,
+            "downloads": 5206,
             "tags": [
                 "text",
                 "enhancement",
@@ -3179,7 +3179,7 @@
                 "guild": null
             },
             "likes": 44,
-            "downloads": 48715,
+            "downloads": 48885,
             "tags": [
                 "chat",
                 "channels",
@@ -3209,7 +3209,7 @@
                 "guild": null
             },
             "likes": 86,
-            "downloads": 66610,
+            "downloads": 66711,
             "tags": [
                 "purple",
                 "flat",
@@ -3243,7 +3243,7 @@
                 }
             },
             "likes": 41,
-            "downloads": 49616,
+            "downloads": 49678,
             "tags": [
                 "chat",
                 "text",
@@ -3277,7 +3277,7 @@
                 }
             },
             "likes": 18,
-            "downloads": 11260,
+            "downloads": 11268,
             "tags": [
                 "enhancement"
             ],
@@ -3293,7 +3293,7 @@
             "file_name": "0BDFDB.plugin.js",
             "type": "plugin",
             "description": "Required Library for DevilBro's Plugins",
-            "version": "4.3.3",
+            "version": "4.3.6",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -3309,14 +3309,14 @@
                 }
             },
             "likes": 250,
-            "downloads": 392612,
+            "downloads": 393095,
             "tags": [
                 "library"
             ],
             "thumbnail_url": "/resources/thumbnails/234.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/a979cbc91ab3d41db04e36429dffa75bcacd003b/Library/0BDFDB.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/5fad7b93493c20ebf28b2df2b971636ef346ba10/Library/0BDFDB.plugin.js",
             "initial_release_date": "2021-03-06T09:38:58.199352Z",
-            "latest_release_date": "2025-10-11T17:47:43.370184Z",
+            "latest_release_date": "2025-10-23T15:24:55.994339Z",
             "guild": null
         },
         "editroles.plugin.js": {
@@ -3325,7 +3325,7 @@
             "file_name": "EditRoles.plugin.js",
             "type": "plugin",
             "description": "Allows you to locally edit Roles",
-            "version": "1.2.5",
+            "version": "1.2.6",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -3341,16 +3341,16 @@
                 }
             },
             "likes": 43,
-            "downloads": 80073,
+            "downloads": 80196,
             "tags": [
                 "roles",
                 "edit",
                 "members"
             ],
             "thumbnail_url": "/resources/thumbnails/314.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/920d18d6364ed4f5fbbc5a3e78f5b45cec26b142/Plugins/EditRoles/EditRoles.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/a6b1466731a54b627b0d3daa78badb455cde421f/Plugins/EditRoles/EditRoles.plugin.js",
             "initial_release_date": "2021-04-02T14:32:23.220841Z",
-            "latest_release_date": "2025-09-19T15:57:00.153132Z",
+            "latest_release_date": "2025-10-22T20:35:46.235708Z",
             "guild": null
         },
         "membercount.plugin.js": {
@@ -3369,8 +3369,8 @@
                 "discord_snowflake": "238108500109033472",
                 "guild": null
             },
-            "likes": 160,
-            "downloads": 196452,
+            "likes": 161,
+            "downloads": 196705,
             "tags": [
                 "members",
                 "servers"
@@ -3398,7 +3398,7 @@
                 "guild": null
             },
             "likes": 19,
-            "downloads": 45008,
+            "downloads": 45439,
             "tags": [
                 "transparent"
             ],
@@ -3430,7 +3430,7 @@
                 }
             },
             "likes": 9,
-            "downloads": 6922,
+            "downloads": 6982,
             "tags": [
                 "notifications",
                 "enhancement",
@@ -3465,8 +3465,8 @@
                     "avatar_hash": "9c81716265f90ddb92c06af468a0094d                  "
                 }
             },
-            "likes": 323,
-            "downloads": 393560,
+            "likes": 324,
+            "downloads": 394164,
             "tags": [
                 "transparent",
                 "red",
@@ -3500,7 +3500,7 @@
                 }
             },
             "likes": 68,
-            "downloads": 44250,
+            "downloads": 44307,
             "tags": [
                 "layout",
                 "customizable",
@@ -3529,7 +3529,7 @@
                 "guild": null
             },
             "likes": 351,
-            "downloads": 325999,
+            "downloads": 326969,
             "tags": [
                 "flat",
                 "dark",
@@ -3559,7 +3559,7 @@
                 "guild": null
             },
             "likes": 229,
-            "downloads": 886201,
+            "downloads": 886817,
             "tags": [
                 "shortcut",
                 "developers",
@@ -3594,7 +3594,7 @@
                 }
             },
             "likes": 46,
-            "downloads": 53829,
+            "downloads": 54016,
             "tags": [
                 "transparent",
                 "abstract"
@@ -3631,8 +3631,8 @@
                     "avatar_hash": "d91b7619db28b45eef53b74be1f8c370                  "
                 }
             },
-            "likes": 148,
-            "downloads": 160380,
+            "likes": 149,
+            "downloads": 161060,
             "tags": [
                 "customizable",
                 "dark",
@@ -3663,7 +3663,7 @@
                 "guild": null
             },
             "likes": 4,
-            "downloads": 6016,
+            "downloads": 6092,
             "tags": [
                 "enhancement",
                 "chat",
@@ -3682,7 +3682,7 @@
             "file_name": "LastMessageDate.plugin.js",
             "type": "plugin",
             "description": "Displays the Last Message Date of a Member for the current Server/DM in the UserPopout and UserModal",
-            "version": "1.5.2",
+            "version": "1.5.3",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -3698,15 +3698,15 @@
                 }
             },
             "likes": 152,
-            "downloads": 218025,
+            "downloads": 218264,
             "tags": [
                 "members",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/509.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/50d8a379b9e98e114a3e4f20871ae1aaea13ab8d/Plugins/LastMessageDate/LastMessageDate.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/eb204b7906ca0057b8a568bd7032a5f10ef8ad97/Plugins/LastMessageDate/LastMessageDate.plugin.js",
             "initial_release_date": "2021-03-06T10:09:26.681869Z",
-            "latest_release_date": "2025-07-27T07:44:06.655575Z",
+            "latest_release_date": "2025-10-22T20:51:18.627666Z",
             "guild": null
         },
         "channelspreview.plugin.js": {
@@ -3731,7 +3731,7 @@
                 }
             },
             "likes": 61,
-            "downloads": 59804,
+            "downloads": 59936,
             "tags": [
                 "servers",
                 "chat",
@@ -3767,7 +3767,7 @@
                 }
             },
             "likes": 117,
-            "downloads": 150035,
+            "downloads": 150265,
             "tags": [
                 "enhancement",
                 "chat",
@@ -3796,7 +3796,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 2285,
+            "downloads": 2308,
             "tags": [
                 "edit",
                 "shortcut",
@@ -3832,7 +3832,7 @@
                 }
             },
             "likes": 15,
-            "downloads": 33480,
+            "downloads": 33536,
             "tags": [
                 "layout",
                 "customizable"
@@ -3865,7 +3865,7 @@
                 "guild": null
             },
             "likes": 31,
-            "downloads": 58426,
+            "downloads": 58476,
             "tags": [
                 "dark",
                 "purple",
@@ -3894,7 +3894,7 @@
                 "guild": null
             },
             "likes": 19,
-            "downloads": 9351,
+            "downloads": 9370,
             "tags": [
                 "shortcut",
                 "utility"
@@ -3922,7 +3922,7 @@
                 "guild": null
             },
             "likes": 29,
-            "downloads": 32882,
+            "downloads": 32924,
             "tags": [
                 "flat",
                 "layout",
@@ -3952,7 +3952,7 @@
                 "guild": null
             },
             "likes": 39,
-            "downloads": 63042,
+            "downloads": 63448,
             "tags": [
                 "enhancement",
                 "chat",
@@ -3981,7 +3981,7 @@
                 "guild": null
             },
             "likes": 26,
-            "downloads": 29686,
+            "downloads": 29983,
             "tags": [
                 "purple",
                 "customizable"
@@ -4009,7 +4009,7 @@
                 "guild": null
             },
             "likes": 2,
-            "downloads": 892,
+            "downloads": 900,
             "tags": [
                 "game",
                 "activity",
@@ -4043,7 +4043,7 @@
                 }
             },
             "likes": 1,
-            "downloads": 1149,
+            "downloads": 1164,
             "tags": [
                 "chat",
                 "text",
@@ -4072,8 +4072,8 @@
                 "discord_snowflake": "267228264580382721",
                 "guild": null
             },
-            "likes": 1112,
-            "downloads": 1002835,
+            "likes": 1113,
+            "downloads": 1003790,
             "tags": [
                 "red",
                 "dark",
@@ -4108,7 +4108,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 1360,
+            "downloads": 1476,
             "tags": [
                 "shortcut",
                 "voice",
@@ -4136,8 +4136,8 @@
                 "discord_snowflake": "309931975102300160",
                 "guild": null
             },
-            "likes": 1202,
-            "downloads": 1351239,
+            "likes": 1203,
+            "downloads": 1352325,
             "tags": [
                 "customizable",
                 "dark",
@@ -4172,7 +4172,7 @@
                 "guild": null
             },
             "likes": 35,
-            "downloads": 35553,
+            "downloads": 35612,
             "tags": [
                 "yellow",
                 "dark",
@@ -4190,7 +4190,7 @@
             "file_name": "EditChannels.plugin.js",
             "type": "plugin",
             "description": "Allows you to locally edit Channels",
-            "version": "4.6.2",
+            "version": "4.6.3",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -4206,15 +4206,15 @@
                 }
             },
             "likes": 34,
-            "downloads": 37049,
+            "downloads": 37085,
             "tags": [
                 "channels",
                 "edit"
             ],
             "thumbnail_url": "/resources/thumbnails/249.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/312ec70f146f11fcd0b1f18c72ce61e7395a777c/Plugins/EditChannels/EditChannels.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/397d9c488586a27fa05357cf4c5c9d352540ab8b/Plugins/EditChannels/EditChannels.plugin.js",
             "initial_release_date": "2021-03-06T09:57:00.586962Z",
-            "latest_release_date": "2025-08-27T14:28:24.285082Z",
+            "latest_release_date": "2025-10-22T20:35:43.875333Z",
             "guild": null
         },
         "activityicons.plugin.js": {
@@ -4239,7 +4239,7 @@
                 }
             },
             "likes": 54,
-            "downloads": 48861,
+            "downloads": 48952,
             "tags": [
                 "status",
                 "enhancement",
@@ -4278,7 +4278,7 @@
                 }
             },
             "likes": 59,
-            "downloads": 54617,
+            "downloads": 54744,
             "tags": [
                 "customizable",
                 "flat",
@@ -4312,7 +4312,7 @@
                 }
             },
             "likes": 65,
-            "downloads": 44781,
+            "downloads": 44902,
             "tags": [
                 "dark",
                 "light"
@@ -4345,7 +4345,7 @@
                 }
             },
             "likes": 100,
-            "downloads": 99237,
+            "downloads": 99316,
             "tags": [
                 "chat",
                 "enhancement"
@@ -4378,7 +4378,7 @@
                 }
             },
             "likes": 275,
-            "downloads": 445766,
+            "downloads": 446411,
             "tags": [
                 "dark"
             ],
@@ -4404,8 +4404,8 @@
                 "discord_snowflake": "153562159161278473",
                 "guild": null
             },
-            "likes": 235,
-            "downloads": 144530,
+            "likes": 236,
+            "downloads": 144773,
             "tags": [
                 "dark",
                 "light",
@@ -4444,7 +4444,7 @@
                 }
             },
             "likes": 36,
-            "downloads": 38641,
+            "downloads": 38731,
             "tags": [
                 "enhancement",
                 "voice",
@@ -4478,7 +4478,7 @@
                 "guild": null
             },
             "likes": 104,
-            "downloads": 197181,
+            "downloads": 197366,
             "tags": [
                 "members",
                 "utility"
@@ -4506,7 +4506,7 @@
                 "guild": null
             },
             "likes": 26,
-            "downloads": 33296,
+            "downloads": 33349,
             "tags": [
                 "enhancement",
                 "organization",
@@ -4526,7 +4526,7 @@
             "file_name": "ZipPreview.plugin.js",
             "type": "plugin",
             "description": "Lets you see inside zip files, and download individual files, without ever downloading/extracting the zip",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "author": {
                 "github_id": "76746384",
                 "github_name": "TheLazySquid",
@@ -4537,14 +4537,14 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 6024,
+            "downloads": 6087,
             "tags": [
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/1536.png",
-            "latest_source_url": "https://raw.githubusercontent.com/TheLazySquid/BetterDiscordPlugins/0213c73935ff1bd6ed272c8fc16d9c07ae6a71d0/plugins/ZipPreview/ZipPreview.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/TheLazySquid/BetterDiscordPlugins/71da200586ed3527c9aca0c35d96068d66cf0cb7/plugins/ZipPreview/ZipPreview.plugin.js",
             "initial_release_date": "2024-12-20T20:50:00.605125Z",
-            "latest_release_date": "2025-08-16T09:59:02.566742Z",
+            "latest_release_date": "2025-10-20T19:04:46.613873Z",
             "guild": null
         },
         "fluent.theme.css": {
@@ -4569,7 +4569,7 @@
                 }
             },
             "likes": 51,
-            "downloads": 50729,
+            "downloads": 50830,
             "tags": [
                 "flat",
                 "dark",
@@ -4602,8 +4602,8 @@
                     "avatar_hash": "840d87c006a42a594deb620339b8d178                  "
                 }
             },
-            "likes": 319,
-            "downloads": 564028,
+            "likes": 320,
+            "downloads": 566529,
             "tags": [
                 "enhancement",
                 "utility"
@@ -4631,7 +4631,7 @@
                 "guild": null
             },
             "likes": 113,
-            "downloads": 128563,
+            "downloads": 128769,
             "tags": [
                 "customizable",
                 "black",
@@ -4662,7 +4662,7 @@
                 "guild": null
             },
             "likes": 1,
-            "downloads": 2581,
+            "downloads": 2596,
             "tags": [
                 "text",
                 "enhancement",
@@ -4692,7 +4692,7 @@
                 "guild": null
             },
             "likes": 13,
-            "downloads": 10060,
+            "downloads": 10237,
             "tags": [
                 "customizable",
                 "game",
@@ -4727,7 +4727,7 @@
                 }
             },
             "likes": 186,
-            "downloads": 244980,
+            "downloads": 245278,
             "tags": [
                 "servers",
                 "organization"
@@ -4755,7 +4755,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 1860,
+            "downloads": 1864,
             "tags": [
                 "game",
                 "text"
@@ -4788,7 +4788,7 @@
                 }
             },
             "likes": 208,
-            "downloads": 177256,
+            "downloads": 177472,
             "tags": [
                 "dark",
                 "customizable",
@@ -4823,7 +4823,7 @@
                 }
             },
             "likes": 25,
-            "downloads": 25485,
+            "downloads": 25513,
             "tags": [
                 "customizable"
             ],
@@ -4850,7 +4850,7 @@
                 "guild": null
             },
             "likes": 125,
-            "downloads": 225658,
+            "downloads": 226025,
             "tags": [
                 "dark",
                 "light",
@@ -4881,7 +4881,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 4849,
+            "downloads": 4924,
             "tags": [
                 "fun",
                 "text",
@@ -4910,7 +4910,7 @@
                 "guild": null
             },
             "likes": 46,
-            "downloads": 54482,
+            "downloads": 54566,
             "tags": [
                 "blue",
                 "black",
@@ -4943,8 +4943,8 @@
                     "avatar_hash": "2c60e7071c4e6f3bf412f42fa9365d35                  "
                 }
             },
-            "likes": 364,
-            "downloads": 450966,
+            "likes": 365,
+            "downloads": 451312,
             "tags": [
                 "other"
             ],
@@ -4981,7 +4981,7 @@
                 }
             },
             "likes": 99,
-            "downloads": 63531,
+            "downloads": 63669,
             "tags": [
                 "customizable",
                 "dark",
@@ -5012,7 +5012,7 @@
                 "guild": null
             },
             "likes": 44,
-            "downloads": 27069,
+            "downloads": 27120,
             "tags": [
                 "notifications",
                 "text",
@@ -5047,8 +5047,8 @@
                     "avatar_hash": "a_421544d89dcae9c3abfd599acbcebee6                "
                 }
             },
-            "likes": 99,
-            "downloads": 66246,
+            "likes": 100,
+            "downloads": 66543,
             "tags": [
                 "customizable",
                 "dark",
@@ -5078,7 +5078,7 @@
                 "guild": null
             },
             "likes": 1,
-            "downloads": 722,
+            "downloads": 741,
             "tags": [
                 "text",
                 "chat",
@@ -5107,7 +5107,7 @@
                 "guild": null
             },
             "likes": 490,
-            "downloads": 830031,
+            "downloads": 831113,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -5137,7 +5137,7 @@
                 "guild": null
             },
             "likes": 82,
-            "downloads": 139470,
+            "downloads": 139679,
             "tags": [
                 "enhancement",
                 "game",
@@ -5173,7 +5173,7 @@
                 }
             },
             "likes": 15,
-            "downloads": 8305,
+            "downloads": 8322,
             "tags": [
                 "utility",
                 "shortcut",
@@ -5207,7 +5207,7 @@
                 "guild": null
             },
             "likes": 61,
-            "downloads": 49064,
+            "downloads": 49415,
             "tags": [
                 "transparent",
                 "customizable",
@@ -5238,7 +5238,7 @@
                 "guild": null
             },
             "likes": 19,
-            "downloads": 17398,
+            "downloads": 17533,
             "tags": [
                 "enhancement",
                 "servers",
@@ -5268,7 +5268,7 @@
                 "guild": null
             },
             "likes": 176,
-            "downloads": 286642,
+            "downloads": 286860,
             "tags": [
                 "flat",
                 "customizable",
@@ -5299,7 +5299,7 @@
                 "guild": null
             },
             "likes": 33,
-            "downloads": 31795,
+            "downloads": 31843,
             "tags": [
                 "light",
                 "dark",
@@ -5329,7 +5329,7 @@
                 "guild": null
             },
             "likes": 113,
-            "downloads": 112302,
+            "downloads": 112506,
             "tags": [
                 "purple",
                 "dark"
@@ -5362,7 +5362,7 @@
                 }
             },
             "likes": 258,
-            "downloads": 311493,
+            "downloads": 312008,
             "tags": [
                 "transparent",
                 "anime",
@@ -5401,7 +5401,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 605,
+            "downloads": 612,
             "tags": [
                 "notifications",
                 "utility"
@@ -5429,7 +5429,7 @@
                 "guild": null
             },
             "likes": 1803,
-            "downloads": 2477381,
+            "downloads": 2479691,
             "tags": [
                 "transparent",
                 "customizable",
@@ -5469,7 +5469,7 @@
                 }
             },
             "likes": 1,
-            "downloads": 2517,
+            "downloads": 2565,
             "tags": [
                 "status",
                 "voice",
@@ -5505,7 +5505,7 @@
                 }
             },
             "likes": 20,
-            "downloads": 12764,
+            "downloads": 12834,
             "tags": [
                 "shortcut",
                 "text",
@@ -5535,7 +5535,7 @@
                 "guild": null
             },
             "likes": 13,
-            "downloads": 13522,
+            "downloads": 13562,
             "tags": [
                 "enhancement"
             ],
@@ -5562,7 +5562,7 @@
                 "guild": null
             },
             "likes": 5,
-            "downloads": 9842,
+            "downloads": 10032,
             "tags": [
                 "layout"
             ],
@@ -5594,7 +5594,7 @@
                 }
             },
             "likes": 51,
-            "downloads": 43240,
+            "downloads": 43293,
             "tags": [
                 "flat",
                 "layout",
@@ -5630,7 +5630,7 @@
                 }
             },
             "likes": 205,
-            "downloads": 229994,
+            "downloads": 230384,
             "tags": [
                 "channels",
                 "members",
@@ -5664,7 +5664,7 @@
                 }
             },
             "likes": 222,
-            "downloads": 304762,
+            "downloads": 305221,
             "tags": [
                 "flat",
                 "dark",
@@ -5698,7 +5698,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 2737,
+            "downloads": 2763,
             "tags": [
                 "notifications",
                 "utility"
@@ -5731,7 +5731,7 @@
                 }
             },
             "likes": 2,
-            "downloads": 6483,
+            "downloads": 6568,
             "tags": [
                 "utility"
             ],
@@ -5763,7 +5763,7 @@
                 }
             },
             "likes": 2,
-            "downloads": 6663,
+            "downloads": 6809,
             "tags": [
                 "activity",
                 "status"
@@ -5791,7 +5791,7 @@
                 "guild": null
             },
             "likes": 60,
-            "downloads": 73597,
+            "downloads": 73740,
             "tags": [
                 "utility",
                 "status",
@@ -5809,7 +5809,7 @@
             "file_name": "DisplayServersAsChannels.plugin.js",
             "type": "plugin",
             "description": "Displays Servers in a similar way as Channels",
-            "version": "1.9.6",
+            "version": "1.9.7",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -5825,15 +5825,15 @@
                 }
             },
             "likes": 44,
-            "downloads": 40137,
+            "downloads": 40179,
             "tags": [
                 "servers",
                 "channels"
             ],
             "thumbnail_url": "/resources/thumbnails/248.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/41aa5609b7f630747c0c39b6db457654b8812518/Plugins/DisplayServersAsChannels/DisplayServersAsChannels.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6f81bb286420d81d8969afa5a180b40bde6e2877/Plugins/DisplayServersAsChannels/DisplayServersAsChannels.plugin.js",
             "initial_release_date": "2021-03-06T09:55:52.447012Z",
-            "latest_release_date": "2025-07-11T11:41:16.160236Z",
+            "latest_release_date": "2025-10-22T20:31:17.841478Z",
             "guild": null
         },
         "showspectators.plugin.js": {
@@ -5858,7 +5858,7 @@
                 }
             },
             "likes": 4,
-            "downloads": 14462,
+            "downloads": 14684,
             "tags": [
                 "enhancement",
                 "members",
@@ -5891,8 +5891,8 @@
                     "avatar_hash": "a82d42e51a8711f98798033bf4ace472                  "
                 }
             },
-            "likes": 12,
-            "downloads": 13342,
+            "likes": 13,
+            "downloads": 13461,
             "tags": [
                 "customizable",
                 "dark",
@@ -5911,7 +5911,7 @@
             "file_name": "NotificationSounds.plugin.js",
             "type": "plugin",
             "description": "Allows you to replace the native Sounds with custom Sounds",
-            "version": "4.0.3",
+            "version": "4.0.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -5927,15 +5927,15 @@
                 }
             },
             "likes": 299,
-            "downloads": 472165,
+            "downloads": 473161,
             "tags": [
                 "notifications",
                 "edit"
             ],
             "thumbnail_url": "/resources/thumbnails/275.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/NotificationSounds/NotificationSounds.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/ecfbc38fc3b6c8bf2074510d60b8f378fd18245b/Plugins/NotificationSounds/NotificationSounds.plugin.js",
             "initial_release_date": "2021-03-06T17:45:34.835051Z",
-            "latest_release_date": "2025-06-28T16:56:51.51018Z",
+            "latest_release_date": "2025-10-22T20:54:39.405849Z",
             "guild": null
         },
         "voicemodeannounce.plugin.js": {
@@ -5955,7 +5955,7 @@
                 "guild": null
             },
             "likes": 6,
-            "downloads": 9082,
+            "downloads": 9098,
             "tags": [
                 "utility",
                 "notifications",
@@ -5984,8 +5984,8 @@
                 "discord_snowflake": "249746236008169473",
                 "guild": null
             },
-            "likes": 398,
-            "downloads": 715344,
+            "likes": 399,
+            "downloads": 716311,
             "tags": [
                 "edit",
                 "chat",
@@ -6016,7 +6016,7 @@
                 "guild": null
             },
             "likes": 26,
-            "downloads": 29650,
+            "downloads": 29681,
             "tags": [
                 "text",
                 "fun"
@@ -6033,7 +6033,7 @@
             "file_name": "ShowConnections.plugin.js",
             "type": "plugin",
             "description": "Shows the connected Accounts of a User in the UserPopout",
-            "version": "1.3.0",
+            "version": "1.3.1",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6049,16 +6049,16 @@
                 }
             },
             "likes": 264,
-            "downloads": 390477,
+            "downloads": 390833,
             "tags": [
                 "members",
                 "enhancement",
                 "activity"
             ],
             "thumbnail_url": "/resources/thumbnails/512.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/030b00dcf03a94b60f5045f368565dc259f9f94b/Plugins/ShowConnections/ShowConnections.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/08bb5381d75ebae3aa4b71d90d8d098897573668/Plugins/ShowConnections/ShowConnections.plugin.js",
             "initial_release_date": "2021-05-31T13:04:52.109016Z",
-            "latest_release_date": "2025-07-31T17:40:27.7002Z",
+            "latest_release_date": "2025-10-22T20:49:36.065174Z",
             "guild": null
         },
         "neutron.theme.css": {
@@ -6078,7 +6078,7 @@
                 "guild": null
             },
             "likes": 173,
-            "downloads": 269311,
+            "downloads": 269663,
             "tags": [
                 "customizable",
                 "blue",
@@ -6114,7 +6114,7 @@
                 }
             },
             "likes": 332,
-            "downloads": 344539,
+            "downloads": 344955,
             "tags": [
                 "customizable",
                 "other"
@@ -6142,7 +6142,7 @@
                 "guild": null
             },
             "likes": 3,
-            "downloads": 8910,
+            "downloads": 8968,
             "tags": [
                 "fun"
             ],
@@ -6169,7 +6169,7 @@
                 "guild": null
             },
             "likes": 20,
-            "downloads": 20012,
+            "downloads": 20099,
             "tags": [
                 "notifications",
                 "servers",
@@ -6187,7 +6187,7 @@
             "file_name": "BetterFriendList.plugin.js",
             "type": "plugin",
             "description": "Adds extra Controls to the Friends Page, for example sort by Name/Status, Search and Amount Numbers, new Tabs",
-            "version": "1.6.4",
+            "version": "1.6.6",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6203,16 +6203,16 @@
                 }
             },
             "likes": 289,
-            "downloads": 389860,
+            "downloads": 390367,
             "tags": [
                 "organization",
                 "friends",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/451.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/97a071fb0b08ff493ff89bf03695cbddc765999f/Plugins/BetterFriendList/BetterFriendList.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/db6b2f162002e2b72f483aef869bae7d9e7a0c1b/Plugins/BetterFriendList/BetterFriendList.plugin.js",
             "initial_release_date": "2021-03-06T09:41:24.009245Z",
-            "latest_release_date": "2025-10-08T19:07:00.162057Z",
+            "latest_release_date": "2025-10-22T21:17:59.234584Z",
             "guild": null
         },
         "translator.plugin.js": {
@@ -6236,8 +6236,8 @@
                     "avatar_hash": "3ed65aef2806f01ceb4022674b50ea1a                  "
                 }
             },
-            "likes": 933,
-            "downloads": 1601286,
+            "likes": 934,
+            "downloads": 1603447,
             "tags": [
                 "chat",
                 "text",
@@ -6271,7 +6271,7 @@
                 }
             },
             "likes": 3,
-            "downloads": 1283,
+            "downloads": 1302,
             "tags": [
                 "enhancement",
                 "friends",
@@ -6300,7 +6300,7 @@
                 "guild": null
             },
             "likes": 4,
-            "downloads": 6294,
+            "downloads": 6320,
             "tags": [
                 "enhancement",
                 "roles"
@@ -6333,7 +6333,7 @@
                 }
             },
             "likes": 93,
-            "downloads": 244370,
+            "downloads": 244782,
             "tags": [
                 "transparent",
                 "customizable",
@@ -6368,7 +6368,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 3255,
+            "downloads": 3303,
             "tags": [
                 "fun",
                 "enhancement",
@@ -6398,8 +6398,8 @@
                 "discord_snowflake": "257528678420840449",
                 "guild": null
             },
-            "likes": 205,
-            "downloads": 102636,
+            "likes": 207,
+            "downloads": 102975,
             "tags": [
                 "dark",
                 "light"
@@ -6416,7 +6416,7 @@
             "file_name": "SpellCheck.plugin.js",
             "type": "plugin",
             "description": "Adds a Spell Check to all Message Inputs. Select a Word and Right Click it to add it to your Dictionary",
-            "version": "1.7.1",
+            "version": "1.7.2",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6432,15 +6432,15 @@
                 }
             },
             "likes": 165,
-            "downloads": 223523,
+            "downloads": 223812,
             "tags": [
                 "text",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/291.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/SpellCheck/SpellCheck.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/acd3bee404f07ae26b7ad29d5a9d33c2ab5aee17/Plugins/SpellCheck/SpellCheck.plugin.js",
             "initial_release_date": "2021-03-06T18:00:54.381397Z",
-            "latest_release_date": "2025-06-28T16:56:16.090669Z",
+            "latest_release_date": "2025-10-22T20:58:18.908007Z",
             "guild": null
         },
         "uirefreshrefresh.theme.css": {
@@ -6460,7 +6460,7 @@
                 "guild": null
             },
             "likes": 4,
-            "downloads": 5374,
+            "downloads": 5490,
             "tags": [
                 "layout"
             ],
@@ -6492,7 +6492,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 1982,
+            "downloads": 2004,
             "tags": [
                 "enhancement"
             ],
@@ -6519,7 +6519,7 @@
                 "guild": null
             },
             "likes": 17,
-            "downloads": 16569,
+            "downloads": 16604,
             "tags": [
                 "utility",
                 "chat",
@@ -6548,7 +6548,7 @@
                 "guild": null
             },
             "likes": 10,
-            "downloads": 15689,
+            "downloads": 15743,
             "tags": [
                 "emotes",
                 "enhancement",
@@ -6582,7 +6582,7 @@
                 }
             },
             "likes": 15,
-            "downloads": 17694,
+            "downloads": 17725,
             "tags": [
                 "utility",
                 "developers"
@@ -6615,7 +6615,7 @@
                 "guild": null
             },
             "likes": 7,
-            "downloads": 7890,
+            "downloads": 7913,
             "tags": [
                 "flat",
                 "dark",
@@ -6633,7 +6633,7 @@
             "file_name": "SpotifyControls.plugin.js",
             "type": "plugin",
             "description": "Adds a Control Panel while listening to Spotify on a connected Account",
-            "version": "1.5.1",
+            "version": "1.5.2",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6649,7 +6649,7 @@
                 }
             },
             "likes": 971,
-            "downloads": 1474123,
+            "downloads": 1475417,
             "tags": [
                 "activity",
                 "shortcut",
@@ -6657,9 +6657,9 @@
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/292.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/9f86c53689080587a9a0ec0632ba788e64a30d6b/Plugins/SpotifyControls/SpotifyControls.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c214e1ce6993351c14127c04f8dcec45162f9f4b/Plugins/SpotifyControls/SpotifyControls.plugin.js",
             "initial_release_date": "2021-03-06T18:01:43.653057Z",
-            "latest_release_date": "2025-07-02T05:17:10.771834Z",
+            "latest_release_date": "2025-10-22T21:00:54.842707Z",
             "guild": null
         },
         "fluent-discord.theme.css": {
@@ -6679,7 +6679,7 @@
                 "guild": null
             },
             "likes": 51,
-            "downloads": 50033,
+            "downloads": 50142,
             "tags": [
                 "dark",
                 "flat"
@@ -6717,7 +6717,7 @@
                 }
             },
             "likes": 11,
-            "downloads": 16154,
+            "downloads": 16188,
             "tags": [
                 "flat",
                 "transparent"
@@ -6745,7 +6745,7 @@
                 "guild": null
             },
             "likes": 7,
-            "downloads": 18753,
+            "downloads": 19035,
             "tags": [
                 "fun",
                 "shortcut",
@@ -6779,7 +6779,7 @@
                 }
             },
             "likes": 240,
-            "downloads": 318557,
+            "downloads": 318889,
             "tags": [
                 "chat",
                 "shortcut",
@@ -6797,7 +6797,7 @@
             "file_name": "OldTitleBar.plugin.js",
             "type": "plugin",
             "description": "Allows you to switch to Discord's old Titlebar",
-            "version": "1.8.7",
+            "version": "1.8.8",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6813,14 +6813,14 @@
                 }
             },
             "likes": 35,
-            "downloads": 37652,
+            "downloads": 37712,
             "tags": [
                 "organization"
             ],
             "thumbnail_url": "/resources/thumbnails/276.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/OldTitleBar/OldTitleBar.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/0a83890baf4a141db38460d15a829d9bc62c14bb/Plugins/OldTitleBar/OldTitleBar.plugin.js",
             "initial_release_date": "2021-03-06T17:46:53.426913Z",
-            "latest_release_date": "2025-06-28T16:54:31.774978Z",
+            "latest_release_date": "2025-10-22T20:55:15.275354Z",
             "guild": null
         },
         "discorddark.theme.css": {
@@ -6840,7 +6840,7 @@
                 "guild": null
             },
             "likes": 75,
-            "downloads": 124023,
+            "downloads": 124187,
             "tags": [
                 "dark",
                 "other",
@@ -6871,7 +6871,7 @@
                 "guild": null
             },
             "likes": 10,
-            "downloads": 16159,
+            "downloads": 16530,
             "tags": [
                 "enhancement",
                 "chat"
@@ -6904,7 +6904,7 @@
                 }
             },
             "likes": 40,
-            "downloads": 46683,
+            "downloads": 46763,
             "tags": [
                 "customizable",
                 "dark",
@@ -6922,7 +6922,7 @@
             "file_name": "TopRoleEverywhere.plugin.js",
             "type": "plugin",
             "description": "Adds the highest Role of a User as a Tag",
-            "version": "3.2.1",
+            "version": "3.2.2",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -6938,16 +6938,16 @@
                 }
             },
             "likes": 55,
-            "downloads": 67364,
+            "downloads": 67425,
             "tags": [
                 "roles",
                 "chat",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/296.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/ea8c9a8752c3f79e0ce0eeceae63a594654edbfc/Plugins/TopRoleEverywhere/TopRoleEverywhere.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6f64fa54934aaf3709370bde8fabcc8feb984730/Plugins/TopRoleEverywhere/TopRoleEverywhere.plugin.js",
             "initial_release_date": "2021-03-06T18:05:08.957411Z",
-            "latest_release_date": "2025-07-30T05:20:51.795763Z",
+            "latest_release_date": "2025-10-22T20:19:33.161191Z",
             "guild": null
         },
         "discordnight.theme.css": {
@@ -6967,7 +6967,7 @@
                 "guild": null
             },
             "likes": 243,
-            "downloads": 568051,
+            "downloads": 568469,
             "tags": [
                 "flat",
                 "customizable",
@@ -7002,7 +7002,7 @@
                 }
             },
             "likes": 59,
-            "downloads": 63820,
+            "downloads": 63925,
             "tags": [
                 "customizable",
                 "dark",
@@ -7031,7 +7031,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 780,
+            "downloads": 802,
             "tags": [
                 "shortcut",
                 "organization",
@@ -7062,7 +7062,7 @@
                 "guild": null
             },
             "likes": 14,
-            "downloads": 10588,
+            "downloads": 10636,
             "tags": [
                 "text",
                 "chat",
@@ -7080,7 +7080,7 @@
             "file_name": "ChannelTabs.plugin.js",
             "type": "plugin",
             "description": "Adds tabs and bookmarks to Discord, just like in a normal web browser.",
-            "version": "2.8.2",
+            "version": "2.8.3",
             "author": {
                 "github_id": "6759716",
                 "github_name": "samfundev",
@@ -7091,16 +7091,16 @@
                 "guild": null
             },
             "likes": 170,
-            "downloads": 185834,
+            "downloads": 186114,
             "tags": [
                 "organization",
                 "shortcut",
                 "enhancement"
             ],
             "thumbnail_url": "/resources/thumbnails/1382.gif",
-            "latest_source_url": "https://raw.githubusercontent.com/samfundev/BetterDiscordStuff/686e2e9158c3a356fe04d01131f7d106ba5471e6/Plugins/ChannelTabs/ChannelTabs.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/samfundev/BetterDiscordStuff/36b9d564a26f759eb956d035e9651bd4d963af04/Plugins/ChannelTabs/ChannelTabs.plugin.js",
             "initial_release_date": "2021-05-02T13:02:04.06993Z",
-            "latest_release_date": "2025-08-28T20:20:00.587907Z",
+            "latest_release_date": "2025-10-21T22:12:19.137133Z",
             "guild": null
         },
         "spotifyenhance.plugin.js": {
@@ -7120,7 +7120,7 @@
                 "guild": null
             },
             "likes": 14,
-            "downloads": 28277,
+            "downloads": 28685,
             "tags": [
                 "enhancement",
                 "utility"
@@ -7148,7 +7148,7 @@
                 "guild": null
             },
             "likes": 10,
-            "downloads": 9909,
+            "downloads": 9958,
             "tags": [
                 "shortcut",
                 "text",
@@ -7177,7 +7177,7 @@
                 "guild": null
             },
             "likes": 14,
-            "downloads": 7702,
+            "downloads": 7716,
             "tags": [
                 "text",
                 "enhancement",
@@ -7211,7 +7211,7 @@
                 }
             },
             "likes": 101,
-            "downloads": 131441,
+            "downloads": 131619,
             "tags": [
                 "enhancement",
                 "utility"
@@ -7228,7 +7228,7 @@
             "file_name": "SimpleUserMenu.plugin.js",
             "type": "plugin",
             "description": "Simplifies the user panel menu, giving it only the essentials and features it had pre-2024.",
-            "version": "1.0.2",
+            "version": "1.0.3",
             "author": {
                 "github_id": "45918062",
                 "github_name": "KingGamingYT",
@@ -7239,16 +7239,16 @@
                 "guild": null
             },
             "likes": 1,
-            "downloads": 822,
+            "downloads": 847,
             "tags": [
                 "shortcut",
                 "enhancement",
                 "organization"
             ],
             "thumbnail_url": "/resources/thumbnails/1677.png",
-            "latest_source_url": "https://raw.githubusercontent.com/KingGamingYT/SimpleUserMenu/3a548c81e4a7b902e4c7557306fe84f98ce4fd1c/SimpleUserMenu.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/KingGamingYT/SimpleUserMenu/d049cc21e66a58b46f38108c88d0a7b9f96e85b8/SimpleUserMenu.plugin.js",
             "initial_release_date": "2025-06-03T07:17:48.809128Z",
-            "latest_release_date": "2025-10-18T00:02:39.24975Z",
+            "latest_release_date": "2025-10-18T07:44:59.796243Z",
             "guild": null
         },
         "sendandforget.plugin.js": {
@@ -7268,7 +7268,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 266,
+            "downloads": 299,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -7296,8 +7296,8 @@
                 "discord_snowflake": "254362351170617345",
                 "guild": null
             },
-            "likes": 122,
-            "downloads": 189129,
+            "likes": 123,
+            "downloads": 189359,
             "tags": [
                 "customizable",
                 "layout",
@@ -7317,7 +7317,7 @@
             "file_name": "EditUsers.plugin.js",
             "type": "plugin",
             "description": "Allows you to locally edit Users",
-            "version": "5.0.8",
+            "version": "5.0.9",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -7333,15 +7333,15 @@
                 }
             },
             "likes": 177,
-            "downloads": 349876,
+            "downloads": 350129,
             "tags": [
                 "edit",
                 "members"
             ],
             "thumbnail_url": "/resources/thumbnails/251.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/dacd2becd56f01cf5421de02d8b96b9539e62b5b/Plugins/EditUsers/EditUsers.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/50466dda2d5c220eb2bf9d8c069b3a0d64e83ed7/Plugins/EditUsers/EditUsers.plugin.js",
             "initial_release_date": "2021-03-06T09:59:17.578711Z",
-            "latest_release_date": "2025-10-17T20:19:12.323259Z",
+            "latest_release_date": "2025-10-22T20:44:59.966936Z",
             "guild": null
         },
         "notifywhenmuted.plugin.js": {
@@ -7366,7 +7366,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 3243,
+            "downloads": 3280,
             "tags": [
                 "notifications",
                 "voice",
@@ -7395,7 +7395,7 @@
                 "guild": null
             },
             "likes": 9,
-            "downloads": 13950,
+            "downloads": 14080,
             "tags": [
                 "fun",
                 "text",
@@ -7429,7 +7429,7 @@
                 }
             },
             "likes": 59,
-            "downloads": 41061,
+            "downloads": 41127,
             "tags": [
                 "activity",
                 "game",
@@ -7447,7 +7447,7 @@
             "file_name": "CustomStatusPresets.plugin.js",
             "type": "plugin",
             "description": "Allows you to save Custom Statuses as Quick Select",
-            "version": "1.3.3",
+            "version": "1.3.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -7463,16 +7463,16 @@
                 }
             },
             "likes": 181,
-            "downloads": 171351,
+            "downloads": 171504,
             "tags": [
                 "status",
                 "activity",
                 "shortcut"
             ],
             "thumbnail_url": "/resources/thumbnails/246.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/195cc0fc9341fc2e42d76aa381f52ea481b925d7/Plugins/CustomStatusPresets/CustomStatusPresets.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6ee67aed7c93bdf456398cf4187f4e8b5844b198/Plugins/CustomStatusPresets/CustomStatusPresets.plugin.js",
             "initial_release_date": "2021-03-06T09:52:42.227691Z",
-            "latest_release_date": "2025-08-19T06:27:21.880571Z",
+            "latest_release_date": "2025-10-22T20:31:11.984826Z",
             "guild": null
         },
         "old-akamegakill-theme.theme.css": {
@@ -7497,7 +7497,7 @@
                 }
             },
             "likes": 213,
-            "downloads": 240289,
+            "downloads": 240964,
             "tags": [
                 "transparent",
                 "red",
@@ -7531,7 +7531,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 1923,
+            "downloads": 1949,
             "tags": [
                 "utility"
             ],
@@ -7558,7 +7558,7 @@
                 "guild": null
             },
             "likes": 1,
-            "downloads": 6080,
+            "downloads": 6115,
             "tags": [
                 "activity",
                 "status",
@@ -7576,7 +7576,7 @@
             "file_name": "GoogleSearchReplace.plugin.js",
             "type": "plugin",
             "description": "Replaces the default Google Text Search with a custom Search Engine",
-            "version": "1.4.0",
+            "version": "1.4.1",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -7592,16 +7592,16 @@
                 }
             },
             "likes": 30,
-            "downloads": 31262,
+            "downloads": 31295,
             "tags": [
                 "text",
                 "shortcut",
                 "search"
             ],
             "thumbnail_url": "/resources/thumbnails/254.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/GoogleSearchReplace/GoogleSearchReplace.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6bd558d7e346ca0a0a3e49e117ba7ea0de253710/Plugins/GoogleSearchReplace/GoogleSearchReplace.plugin.js",
             "initial_release_date": "2021-03-06T10:03:23.090538Z",
-            "latest_release_date": "2025-06-28T16:55:06.386653Z",
+            "latest_release_date": "2025-10-22T20:11:59.263399Z",
             "guild": null
         },
         "wayafk.plugin.js": {
@@ -7621,7 +7621,7 @@
                 "guild": null
             },
             "likes": 1,
-            "downloads": 3130,
+            "downloads": 3148,
             "tags": [
                 "utility"
             ],
@@ -7653,7 +7653,7 @@
                 }
             },
             "likes": 19,
-            "downloads": 45211,
+            "downloads": 45551,
             "tags": [
                 "channels",
                 "voice",
@@ -7673,7 +7673,7 @@
             "file_name": "StaffTag.plugin.js",
             "type": "plugin",
             "description": "Adds a Crown/Tag to Server Owners (or Admins/Management)",
-            "version": "1.6.9",
+            "version": "1.7.0",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -7689,15 +7689,15 @@
                 }
             },
             "likes": 237,
-            "downloads": 312744,
+            "downloads": 313109,
             "tags": [
                 "roles",
                 "members"
             ],
             "thumbnail_url": "/resources/thumbnails/340.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/StaffTag/StaffTag.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6f64fa54934aaf3709370bde8fabcc8feb984730/Plugins/StaffTag/StaffTag.plugin.js",
             "initial_release_date": "2021-04-23T10:12:01.602413Z",
-            "latest_release_date": "2025-06-28T16:56:28.928178Z",
+            "latest_release_date": "2025-10-22T20:19:38.645211Z",
             "guild": null
         },
         "pasteandsend.plugin.js": {
@@ -7717,7 +7717,7 @@
                 "guild": null
             },
             "likes": 0,
-            "downloads": 1293,
+            "downloads": 1305,
             "tags": [
                 "shortcut",
                 "text",
@@ -7746,7 +7746,7 @@
                 "guild": null
             },
             "likes": 39,
-            "downloads": 46796,
+            "downloads": 46878,
             "tags": [
                 "emotes",
                 "enhancement",
@@ -7775,7 +7775,7 @@
                 "guild": null
             },
             "likes": 8,
-            "downloads": 17576,
+            "downloads": 17759,
             "tags": [
                 "dark",
                 "game",
@@ -7809,7 +7809,7 @@
                 }
             },
             "likes": 221,
-            "downloads": 502210,
+            "downloads": 502602,
             "tags": [
                 "members",
                 "enhancement"
@@ -7841,8 +7841,8 @@
                     "avatar_hash": "a_0284b0297857e340d8d6a036ae4557e7                "
                 }
             },
-            "likes": 441,
-            "downloads": 471495,
+            "likes": 442,
+            "downloads": 471968,
             "tags": [
                 "dark",
                 "flat"
@@ -7875,7 +7875,7 @@
                 }
             },
             "likes": 48,
-            "downloads": 85125,
+            "downloads": 85262,
             "tags": [
                 "dark",
                 "light",
@@ -7910,7 +7910,7 @@
                 }
             },
             "likes": 29,
-            "downloads": 10578,
+            "downloads": 10591,
             "tags": [
                 "chat",
                 "text",
@@ -7944,7 +7944,7 @@
                 }
             },
             "likes": 164,
-            "downloads": 219742,
+            "downloads": 219928,
             "tags": [
                 "other"
             ],
@@ -7976,7 +7976,7 @@
                 }
             },
             "likes": 17,
-            "downloads": 12317,
+            "downloads": 12354,
             "tags": [
                 "enhancement",
                 "servers",
@@ -8010,7 +8010,7 @@
                 }
             },
             "likes": 540,
-            "downloads": 835597,
+            "downloads": 836508,
             "tags": [
                 "chat",
                 "shortcut",
@@ -8044,7 +8044,7 @@
                 }
             },
             "likes": 4,
-            "downloads": 1931,
+            "downloads": 1949,
             "tags": [
                 "notifications",
                 "enhancement",
@@ -8074,7 +8074,7 @@
                 "guild": null
             },
             "likes": 43,
-            "downloads": 64857,
+            "downloads": 64993,
             "tags": [
                 "green",
                 "dark",
@@ -8109,7 +8109,7 @@
                 }
             },
             "likes": 24,
-            "downloads": 27748,
+            "downloads": 27856,
             "tags": [
                 "channels",
                 "utility"
@@ -8137,7 +8137,7 @@
                 "guild": null
             },
             "likes": 848,
-            "downloads": 1340266,
+            "downloads": 1341927,
             "tags": [
                 "anime",
                 "customizable",
@@ -8177,7 +8177,7 @@
                 }
             },
             "likes": 20,
-            "downloads": 21674,
+            "downloads": 21703,
             "tags": [
                 "notifications",
                 "enhancement"
@@ -8209,8 +8209,8 @@
                 "discord_snowflake": "137259132305539072",
                 "guild": null
             },
-            "likes": 786,
-            "downloads": 672421,
+            "likes": 787,
+            "downloads": 673163,
             "tags": [
                 "black",
                 "game",
@@ -8239,7 +8239,7 @@
                 "guild": null
             },
             "likes": 20,
-            "downloads": 45765,
+            "downloads": 46013,
             "tags": [
                 "voice",
                 "enhancement",
@@ -8272,8 +8272,8 @@
                     "avatar_hash": "a82d42e51a8711f98798033bf4ace472                  "
                 }
             },
-            "likes": 434,
-            "downloads": 814601,
+            "likes": 437,
+            "downloads": 815812,
             "tags": [
                 "customizable",
                 "dark",
@@ -8307,7 +8307,7 @@
                 "guild": null
             },
             "likes": 54,
-            "downloads": 61814,
+            "downloads": 62098,
             "tags": [
                 "customizable",
                 "black"
@@ -8335,7 +8335,7 @@
                 "guild": null
             },
             "likes": 11,
-            "downloads": 12540,
+            "downloads": 12633,
             "tags": [
                 "text",
                 "enhancement",
@@ -8355,7 +8355,7 @@
             "file_name": "AvatarSettingsButton.plugin.js",
             "type": "plugin",
             "description": "Moves the User Settings button to left clicking on the user avatar, with the status picker and context menu still available on configurable actions. ",
-            "version": "2.2.6",
+            "version": "2.2.7",
             "author": {
                 "github_id": "68879269",
                 "github_name": "Neodymium7",
@@ -8371,15 +8371,15 @@
                 }
             },
             "likes": 15,
-            "downloads": 10206,
+            "downloads": 10223,
             "tags": [
                 "organization",
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/970.gif",
-            "latest_source_url": "https://raw.githubusercontent.com/Neodymium7/BetterDiscordStuff/bbc6cdebc4f5ae24addeae9dbe1b8acb3c68a4ae/AvatarSettingsButton/AvatarSettingsButton.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/Neodymium7/BetterDiscordStuff/c777f04dbd11a265984bcd93f312fb5306c555c7/AvatarSettingsButton/AvatarSettingsButton.plugin.js",
             "initial_release_date": "2022-01-19T21:50:38.515847Z",
-            "latest_release_date": "2025-09-25T05:27:55.949263Z",
+            "latest_release_date": "2025-10-18T21:27:45.698355Z",
             "guild": null
         },
         "shortcutscreensharescreen.plugin.js": {
@@ -8404,7 +8404,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 811,
+            "downloads": 824,
             "tags": [
                 "game",
                 "shortcut",
@@ -8439,7 +8439,7 @@
                 }
             },
             "likes": 112,
-            "downloads": 162986,
+            "downloads": 163237,
             "tags": [
                 "transparent",
                 "anime"
@@ -8477,7 +8477,7 @@
                 }
             },
             "likes": 30,
-            "downloads": 23737,
+            "downloads": 23769,
             "tags": [
                 "emotes",
                 "utility",
@@ -8506,7 +8506,7 @@
                 "guild": null
             },
             "likes": 114,
-            "downloads": 139246,
+            "downloads": 139346,
             "tags": [
                 "enhancement",
                 "servers",
@@ -8542,7 +8542,7 @@
                 }
             },
             "likes": 1,
-            "downloads": 706,
+            "downloads": 716,
             "tags": [
                 "game",
                 "activity",
@@ -8571,7 +8571,7 @@
                 "guild": null
             },
             "likes": 9,
-            "downloads": 5809,
+            "downloads": 5866,
             "tags": [
                 "shortcut",
                 "text",
@@ -8600,7 +8600,7 @@
                 "guild": null
             },
             "likes": 4,
-            "downloads": 10560,
+            "downloads": 10583,
             "tags": [
                 "abstract",
                 "flat",
@@ -8631,7 +8631,7 @@
                 "guild": null
             },
             "likes": 9,
-            "downloads": 9562,
+            "downloads": 9589,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -8660,7 +8660,7 @@
                 "guild": null
             },
             "likes": 185,
-            "downloads": 270585,
+            "downloads": 271146,
             "tags": [
                 "channels",
                 "utility"
@@ -8693,7 +8693,7 @@
                 }
             },
             "likes": 19,
-            "downloads": 10266,
+            "downloads": 10279,
             "tags": [
                 "enhancement",
                 "servers",
@@ -8731,8 +8731,8 @@
                     "avatar_hash": "2c60e7071c4e6f3bf412f42fa9365d35                  "
                 }
             },
-            "likes": 348,
-            "downloads": 423669,
+            "likes": 350,
+            "downloads": 424146,
             "tags": [
                 "dark",
                 "abstract"
@@ -8765,7 +8765,7 @@
                 "guild": null
             },
             "likes": 7,
-            "downloads": 9543,
+            "downloads": 9617,
             "tags": [
                 "enhancement",
                 "utility"
@@ -8793,7 +8793,7 @@
                 "guild": null
             },
             "likes": 14,
-            "downloads": 15817,
+            "downloads": 15887,
             "tags": [
                 "enhancement",
                 "chat",
@@ -8811,7 +8811,7 @@
             "file_name": "ImageUtilities.plugin.js",
             "type": "plugin",
             "description": "Adds several Utilities for Images/Videos (Gallery, Download, Reverse Search, Zoom, Copy, etc.)",
-            "version": "5.6.3",
+            "version": "5.6.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -8827,14 +8827,14 @@
                 }
             },
             "likes": 493,
-            "downloads": 775704,
+            "downloads": 776500,
             "tags": [
                 "utility"
             ],
             "thumbnail_url": "/resources/thumbnails/271.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/2f8a8c0f110fca47965182c341b8dafdea6744c5/Plugins/ImageUtilities/ImageUtilities.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/84fcd86e11a095c215bc0f2df98cca27a4a32f0e/Plugins/ImageUtilities/ImageUtilities.plugin.js",
             "initial_release_date": "2021-03-06T10:07:22.026062Z",
-            "latest_release_date": "2025-07-09T08:36:41.785988Z",
+            "latest_release_date": "2025-10-22T20:11:55.16769Z",
             "guild": null
         },
         "bettersearchpage.plugin.js": {
@@ -8859,7 +8859,7 @@
                 }
             },
             "likes": 151,
-            "downloads": 111344,
+            "downloads": 111450,
             "tags": [
                 "search",
                 "enhancement"
@@ -8887,7 +8887,7 @@
                 "guild": null
             },
             "likes": 1087,
-            "downloads": 1868047,
+            "downloads": 1869838,
             "tags": [
                 "transparent",
                 "customizable",
@@ -8926,7 +8926,7 @@
                 }
             },
             "likes": 576,
-            "downloads": 659106,
+            "downloads": 659683,
             "tags": [
                 "transparent",
                 "customizable"
@@ -8954,7 +8954,7 @@
                 "guild": null
             },
             "likes": 17,
-            "downloads": 40891,
+            "downloads": 41129,
             "tags": [
                 "fun",
                 "emotes",
@@ -8989,7 +8989,7 @@
                 }
             },
             "likes": 557,
-            "downloads": 1067014,
+            "downloads": 1068035,
             "tags": [
                 "channels",
                 "chat",
@@ -9029,7 +9029,7 @@
                 }
             },
             "likes": 56,
-            "downloads": 29033,
+            "downloads": 29092,
             "tags": [
                 "organization",
                 "chat",
@@ -9068,7 +9068,7 @@
                 }
             },
             "likes": 4,
-            "downloads": 3482,
+            "downloads": 3527,
             "tags": [
                 "shortcut",
                 "text",
@@ -9104,7 +9104,7 @@
                 }
             },
             "likes": 31,
-            "downloads": 13627,
+            "downloads": 13652,
             "tags": [
                 "members",
                 "utility"
@@ -9137,7 +9137,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 4689,
+            "downloads": 4743,
             "tags": [
                 "channels",
                 "voice",
@@ -9173,7 +9173,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 720,
+            "downloads": 741,
             "tags": [
                 "channels",
                 "servers",
@@ -9202,7 +9202,7 @@
                 "guild": null
             },
             "likes": 245,
-            "downloads": 225257,
+            "downloads": 225832,
             "tags": [
                 "dark",
                 "game",
@@ -9222,7 +9222,7 @@
             "file_name": "ServerHider.plugin.js",
             "type": "plugin",
             "description": "Allows you to hide certain Servers in your Server List",
-            "version": "6.3.3",
+            "version": "6.3.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -9238,15 +9238,15 @@
                 }
             },
             "likes": 42,
-            "downloads": 56842,
+            "downloads": 56917,
             "tags": [
                 "servers",
                 "organization"
             ],
             "thumbnail_url": "/resources/thumbnails/289.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/c756d0ed59938a7713458b7e3f2b36f868598f68/Plugins/ServerHider/ServerHider.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/a97646ac53d88af24bda16b7e552fe69f1ea9294/Plugins/ServerHider/ServerHider.plugin.js",
             "initial_release_date": "2021-03-06T17:59:31.435394Z",
-            "latest_release_date": "2025-06-28T16:57:32.574288Z",
+            "latest_release_date": "2025-10-22T20:14:05.240986Z",
             "guild": null
         },
         "aplatformindicators.plugin.js": {
@@ -9271,7 +9271,7 @@
                 }
             },
             "likes": 203,
-            "downloads": 279786,
+            "downloads": 280130,
             "tags": [
                 "status",
                 "shortcut",
@@ -9306,7 +9306,7 @@
                 "guild": null
             },
             "likes": 17,
-            "downloads": 24634,
+            "downloads": 24736,
             "tags": [
                 "flat",
                 "transparent",
@@ -9341,7 +9341,7 @@
                 }
             },
             "likes": 110,
-            "downloads": 162001,
+            "downloads": 162200,
             "tags": [
                 "text",
                 "enhancement",
@@ -9370,7 +9370,7 @@
                 "guild": null
             },
             "likes": 80,
-            "downloads": 52953,
+            "downloads": 53065,
             "tags": [
                 "other"
             ],
@@ -9407,7 +9407,7 @@
                 }
             },
             "likes": 177,
-            "downloads": 244308,
+            "downloads": 244543,
             "tags": [
                 "channels"
             ],
@@ -9434,7 +9434,7 @@
                 "guild": null
             },
             "likes": 6,
-            "downloads": 3596,
+            "downloads": 3607,
             "tags": [
                 "channels",
                 "enhancement",
@@ -9463,7 +9463,7 @@
                 "guild": null
             },
             "likes": 46,
-            "downloads": 49436,
+            "downloads": 49530,
             "tags": [
                 "blue",
                 "customizable",
@@ -9492,7 +9492,7 @@
                 "guild": null
             },
             "likes": 21,
-            "downloads": 23638,
+            "downloads": 23677,
             "tags": [
                 "dark",
                 "flat"
@@ -9520,7 +9520,7 @@
                 "guild": null
             },
             "likes": 68,
-            "downloads": 80542,
+            "downloads": 81022,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -9549,7 +9549,7 @@
                 "guild": null
             },
             "likes": 86,
-            "downloads": 180654,
+            "downloads": 180821,
             "tags": [
                 "dark",
                 "abstract",
@@ -9569,7 +9569,7 @@
             "file_name": "ServerDetails.plugin.js",
             "type": "plugin",
             "description": "Shows Server Details in the Server List Tooltip",
-            "version": "1.3.1",
+            "version": "1.3.2",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -9585,16 +9585,16 @@
                 }
             },
             "likes": 294,
-            "downloads": 510320,
+            "downloads": 510786,
             "tags": [
                 "servers",
                 "utility",
                 "status"
             ],
             "thumbnail_url": "/resources/thumbnails/287.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/7f6f0db801e89e898f2c4ae62a40aae5adb2b397/Plugins/ServerDetails/ServerDetails.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/6f64fa54934aaf3709370bde8fabcc8feb984730/Plugins/ServerDetails/ServerDetails.plugin.js",
             "initial_release_date": "2021-03-06T17:58:11.519937Z",
-            "latest_release_date": "2025-07-30T05:26:56.848071Z",
+            "latest_release_date": "2025-10-22T20:19:44.888294Z",
             "guild": null
         },
         "onlinefriendcount.plugin.js": {
@@ -9614,7 +9614,7 @@
                 "guild": null
             },
             "likes": 177,
-            "downloads": 300447,
+            "downloads": 300802,
             "tags": [
                 "friends",
                 "enhancement"
@@ -9647,7 +9647,7 @@
                 }
             },
             "likes": 0,
-            "downloads": 2860,
+            "downloads": 2908,
             "tags": [
                 "voice",
                 "enhancement"
@@ -9675,7 +9675,7 @@
                 "guild": null
             },
             "likes": 12,
-            "downloads": 19086,
+            "downloads": 19288,
             "tags": [
                 "shortcut",
                 "enhancement",
@@ -9705,7 +9705,7 @@
                 "guild": null
             },
             "likes": 29,
-            "downloads": 21526,
+            "downloads": 21570,
             "tags": [
                 "utility",
                 "enhancement"
@@ -9733,7 +9733,7 @@
                 "guild": null
             },
             "likes": 8,
-            "downloads": 11895,
+            "downloads": 11920,
             "tags": [
                 "utility"
             ],
@@ -9749,7 +9749,7 @@
             "file_name": "ReadAllNotificationsButton.plugin.js",
             "type": "plugin",
             "description": "Adds a Clear Button to the Server List and the Mentions Popout",
-            "version": "1.8.3",
+            "version": "1.8.4",
             "author": {
                 "github_id": "23700969",
                 "github_name": "mwittrien",
@@ -9765,15 +9765,15 @@
                 }
             },
             "likes": 701,
-            "downloads": 1329104,
+            "downloads": 1330850,
             "tags": [
                 "notifications",
                 "shortcut"
             ],
             "thumbnail_url": "/resources/thumbnails/281.png",
-            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/db374efd378d96c590deef3c68afbdb454b47357/Plugins/ReadAllNotificationsButton/ReadAllNotificationsButton.plugin.js",
+            "latest_source_url": "https://raw.githubusercontent.com/mwittrien/BetterDiscordAddons/16d5ee46c880202592f08a851505b4157d0f46e7/Plugins/ReadAllNotificationsButton/ReadAllNotificationsButton.plugin.js",
             "initial_release_date": "2021-03-06T17:53:14.399855Z",
-            "latest_release_date": "2025-07-11T15:34:48.789271Z",
+            "latest_release_date": "2025-10-22T20:13:58.496744Z",
             "guild": null
         },
         "t1.theme.css": {
@@ -9793,7 +9793,7 @@
                 "guild": null
             },
             "likes": 99,
-            "downloads": 187458,
+            "downloads": 187923,
             "tags": [
                 "layout",
                 "customizable",
@@ -9828,7 +9828,7 @@
                 }
             },
             "likes": 2,
-            "downloads": 2255,
+            "downloads": 2279,
             "tags": [
                 "notifications",
                 "channels",
@@ -9863,7 +9863,7 @@
                 }
             },
             "likes": 73,
-            "downloads": 85065,
+            "downloads": 85165,
             "tags": [
                 "layout",
                 "customizable"
@@ -9891,7 +9891,7 @@
                 "guild": null
             },
             "likes": 2,
-            "downloads": 4990,
+            "downloads": 5032,
             "tags": [
                 "activity",
                 "status",
@@ -9925,7 +9925,7 @@
                 }
             },
             "likes": 128,
-            "downloads": 145819,
+            "downloads": 146035,
             "tags": [
                 "security"
             ],
@@ -9962,7 +9962,7 @@
                 }
             },
             "likes": 65,
-            "downloads": 90591,
+            "downloads": 90729,
             "tags": [
                 "flat",
                 "customizable",
@@ -9997,7 +9997,7 @@
                 }
             },
             "likes": 54,
-            "downloads": 72202,
+            "downloads": 72588,
             "tags": [
                 "customizable",
                 "space",
@@ -10026,7 +10026,7 @@
                 "guild": null
             },
             "likes": 13,
-            "downloads": 18541,
+            "downloads": 18673,
             "tags": [
                 "customizable",
                 "dark",
@@ -10060,7 +10060,7 @@
                 }
             },
             "likes": 213,
-            "downloads": 240001,
+            "downloads": 240250,
             "tags": [
                 "chat",
                 "text"
@@ -10087,8 +10087,8 @@
                 "discord_snowflake": "427179231164760066",
                 "guild": null
             },
-            "likes": 39,
-            "downloads": 45040,
+            "likes": 40,
+            "downloads": 45082,
             "tags": [
                 "fun",
                 "text",

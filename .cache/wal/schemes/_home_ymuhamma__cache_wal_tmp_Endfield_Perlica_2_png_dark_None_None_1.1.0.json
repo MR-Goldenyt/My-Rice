@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Endfield_Perlica_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#070E15",
+        "foreground": "#d5d9db",
+        "cursor": "#d5d9db"
+    },
+    "colors": {
+        "color0": "#070E15",
+        "color1": "#4D64A3",
+        "color2": "#6D8B9B",
+        "color3": "#768CD9",
+        "color4": "#828083",
+        "color5": "#9BA3A5",
+        "color6": "#9FB2CF",
+        "color7": "#d5d9db",
+        "color8": "#959799",
+        "color9": "#4D64A3",
+        "color10": "#6D8B9B",
+        "color11": "#768CD9",
+        "color12": "#828083",
+        "color13": "#9BA3A5",
+        "color14": "#9FB2CF",
+        "color15": "#d5d9db"
+    }
+}

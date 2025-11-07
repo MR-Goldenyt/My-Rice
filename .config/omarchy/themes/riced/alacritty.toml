@@ -1,33 +1,33 @@
 [colors]
 [colors.primary]
-background = "#0f0c14"
-foreground = "#b4c4d8"
-dim_foreground = "#b4c4d8"
+background = "#041417"
+foreground = "#cebeb2"
+dim_foreground = "#cebeb2"
 
 [colors.cursor]
-text = "#0f0c14"
-cursor = "#b4c4d8"
+text = "#041417"
+cursor = "#cebeb2"
 
 [colors.selection]
 text = "CellForeground"
-background = "#0f0c14"
+background = "#041417"
 
 [colors.normal]
-black   = "#0f0c14"
-red     = "#494D70"
-green   = "#3E5881"
-yellow  = "#536A92"
-blue    = "#596C94"
-magenta = "#6C819E"
-cyan    = "#7089AF"
-white   = "#b4c4d8"
+black   = "#041417"
+red     = "#37484E"
+green   = "#494D4D"
+yellow  = "#705347"
+blue    = "#71675F"
+magenta = "#A0644E"
+cyan    = "#DA7857"
+white   = "#cebeb2"
 
 [colors.bright]
-black   = "#7d8997"
-red     = "#494D70"
-green   = "#3E5881"
-yellow  = "#536A92"
-blue    = "#596C94"
-magenta = "#6C819E"
-cyan    = "#7089AF"
-white   = "#b4c4d8"
+black   = "#90857c"
+red     = "#37484E"
+green   = "#494D4D"
+yellow  = "#705347"
+blue    = "#71675F"
+magenta = "#A0644E"
+cyan    = "#DA7857"
+white   = "#cebeb2"

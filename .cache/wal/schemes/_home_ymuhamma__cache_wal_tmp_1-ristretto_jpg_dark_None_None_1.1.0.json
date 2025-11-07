@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-ristretto.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#151312",
+        "foreground": "#e2c49f",
+        "cursor": "#e2c49f"
+    },
+    "colors": {
+        "color0": "#151312",
+        "color1": "#BC4924",
+        "color2": "#D6692D",
+        "color3": "#DE772E",
+        "color4": "#92794A",
+        "color5": "#6E825E",
+        "color6": "#AB8C54",
+        "color7": "#e2c49f",
+        "color8": "#9e896f",
+        "color9": "#BC4924",
+        "color10": "#D6692D",
+        "color11": "#DE772E",
+        "color12": "#92794A",
+        "color13": "#6E825E",
+        "color14": "#AB8C54",
+        "color15": "#e2c49f"
+    }
+}

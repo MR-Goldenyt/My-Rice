@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Wuthering_Carlotta.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0f131b",
+        "foreground": "#8cc9d9",
+        "cursor": "#8cc9d9"
+    },
+    "colors": {
+        "color0": "#0f131b",
+        "color1": "#B44852",
+        "color2": "#98675F",
+        "color3": "#7D817D",
+        "color4": "#A88F73",
+        "color5": "#1D6F8B",
+        "color6": "#4F7488",
+        "color7": "#8cc9d9",
+        "color8": "#628c97",
+        "color9": "#B44852",
+        "color10": "#98675F",
+        "color11": "#7D817D",
+        "color12": "#A88F73",
+        "color13": "#1D6F8B",
+        "color14": "#4F7488",
+        "color15": "#8cc9d9"
+    }
+}

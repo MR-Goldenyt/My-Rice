@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Arknight_Mumu.png",
+    "alpha": "100",
+    "special": {
+        "background": "#11130e",
+        "foreground": "#dddcd0",
+        "cursor": "#dddcd0"
+    },
+    "colors": {
+        "color0": "#11130e",
+        "color1": "#919172",
+        "color2": "#C7C074",
+        "color3": "#857E84",
+        "color4": "#A0A091",
+        "color5": "#B2B2AA",
+        "color6": "#BFBFB0",
+        "color7": "#dddcd0",
+        "color8": "#9a9a91",
+        "color9": "#919172",
+        "color10": "#C7C074",
+        "color11": "#857E84",
+        "color12": "#A0A091",
+        "color13": "#B2B2AA",
+        "color14": "#BFBFB0",
+        "color15": "#dddcd0"
+    }
+}

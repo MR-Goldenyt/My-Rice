@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/mamohsen.png",
+    "alpha": "100",
+    "special": {
+        "background": "#041417",
+        "foreground": "#cebeb2",
+        "cursor": "#cebeb2"
+    },
+    "colors": {
+        "color0": "#041417",
+        "color1": "#37484E",
+        "color2": "#494D4D",
+        "color3": "#705347",
+        "color4": "#71675F",
+        "color5": "#A0644E",
+        "color6": "#DA7857",
+        "color7": "#cebeb2",
+        "color8": "#90857c",
+        "color9": "#37484E",
+        "color10": "#494D4D",
+        "color11": "#705347",
+        "color12": "#71675F",
+        "color13": "#A0644E",
+        "color14": "#DA7857",
+        "color15": "#cebeb2"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-catppuccin.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0D1019",
+        "foreground": "#e0cbf0",
+        "cursor": "#e0cbf0"
+    },
+    "colors": {
+        "color0": "#0D1019",
+        "color1": "#8E73A6",
+        "color2": "#9C7FC1",
+        "color3": "#B18FD3",
+        "color4": "#CCA1D5",
+        "color5": "#D3A6D7",
+        "color6": "#C49EF0",
+        "color7": "#e0cbf0",
+        "color8": "#9c8ea8",
+        "color9": "#8E73A6",
+        "color10": "#9C7FC1",
+        "color11": "#B18FD3",
+        "color12": "#CCA1D5",
+        "color13": "#D3A6D7",
+        "color14": "#C49EF0",
+        "color15": "#e0cbf0"
+    }
+}

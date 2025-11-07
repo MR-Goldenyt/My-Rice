@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Endfields_Endministrator.png",
+    "alpha": "100",
+    "special": {
+        "background": "#13130f",
+        "foreground": "#eaeadf",
+        "cursor": "#eaeadf"
+    },
+    "colors": {
+        "color0": "#13130f",
+        "color1": "#AAA536",
+        "color2": "#9B9966",
+        "color3": "#D2D068",
+        "color4": "#A5A596",
+        "color5": "#C3BCA2",
+        "color6": "#DDDCA4",
+        "color7": "#eaeadf",
+        "color8": "#a3a39c",
+        "color9": "#AAA536",
+        "color10": "#9B9966",
+        "color11": "#D2D068",
+        "color12": "#A5A596",
+        "color13": "#C3BCA2",
+        "color14": "#DDDCA4",
+        "color15": "#eaeadf"
+    }
+}

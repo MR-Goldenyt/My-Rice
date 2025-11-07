@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/1-grubox.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#111711",
+        "foreground": "#d2d5b3",
+        "cursor": "#d2d5b3"
+    },
+    "colors": {
+        "color0": "#111711",
+        "color1": "#50724A",
+        "color2": "#5C734F",
+        "color3": "#5B833D",
+        "color4": "#6B8957",
+        "color5": "#6E8D61",
+        "color6": "#8EA470",
+        "color7": "#d2d5b3",
+        "color8": "#93957d",
+        "color9": "#50724A",
+        "color10": "#5C734F",
+        "color11": "#5B833D",
+        "color12": "#6B8957",
+        "color13": "#6E8D61",
+        "color14": "#8EA470",
+        "color15": "#d2d5b3"
+    }
+}

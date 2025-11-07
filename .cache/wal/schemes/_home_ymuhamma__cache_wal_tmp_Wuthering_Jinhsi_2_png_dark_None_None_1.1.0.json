@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/ymuhamma/.cache/wal/tmp/Wuthering_Jinhsi_2.png",
+    "alpha": "100",
+    "special": {
+        "background": "#26312a",
+        "foreground": "#cfdedc",
+        "cursor": "#cfdedc"
+    },
+    "colors": {
+        "color0": "#26312a",
+        "color1": "#67ACB8",
+        "color2": "#99A49C",
+        "color3": "#ABB2A8",
+        "color4": "#C1B99E",
+        "color5": "#B0C4B7",
+        "color6": "#CFCAAD",
+        "color7": "#cfdedc",
+        "color8": "#909b9a",
+        "color9": "#67ACB8",
+        "color10": "#99A49C",
+        "color11": "#ABB2A8",
+        "color12": "#C1B99E",
+        "color13": "#B0C4B7",
+        "color14": "#CFCAAD",
+        "color15": "#cfdedc"
+    }
+}
